@@ -1,0 +1,1923 @@
+{
+  "version": 2,
+  "groups": [
+    {
+      "id": "vize",
+      "title": "Vize",
+      "exam": "vize"
+    },
+    {
+      "id": "final",
+      "title": "Final",
+      "exam": "final"
+    },
+    {
+      "id": "butunleme",
+      "title": "Bütünleme",
+      "exam": "butunleme"
+    },
+    {
+      "id": "quiz",
+      "title": "Kısa sınavlar",
+      "exam": "quiz"
+    },
+    {
+      "id": "alistirma",
+      "title": "Alıştırma",
+      "exam": "practice"
+    }
+  ],
+  "topics": [
+    {
+      "id": "nesneler",
+      "title": "Nesneler, referanslar ve UML",
+      "lesson": "nesneler"
+    },
+    {
+      "id": "kalitim",
+      "title": "Kalıtım ve dinamik bağlama",
+      "lesson": "kalitim"
+    },
+    {
+      "id": "istisnalar",
+      "title": "İstisnalar, dosyalar ve test",
+      "lesson": "istisnalar"
+    },
+    {
+      "id": "soyutlama",
+      "title": "Soyut sınıflar ve arayüzler",
+      "lesson": "soyutlama"
+    },
+    {
+      "id": "ozyineleme",
+      "title": "Özyineleme ve çağrı yığını",
+      "lesson": "ozyineleme"
+    },
+    {
+      "id": "jenerikler",
+      "title": "Jenerik türler ve sınırlar",
+      "lesson": "jenerikler"
+    },
+    {
+      "id": "koleksiyonlar",
+      "title": "Liste, kuyruk ve öncelik",
+      "lesson": "koleksiyonlar"
+    },
+    {
+      "id": "kumeler",
+      "title": "Kümeler, anahtarlar ve not kayıtları",
+      "lesson": "kumeler"
+    },
+    {
+      "id": "siralama",
+      "title": "Algoritma maliyeti ve sıralama",
+      "lesson": "siralama"
+    }
+  ],
+  "papers": [
+    {
+      "id": "2018-vize",
+      "title": "2018 Vize A",
+      "file": "exams/archive/2018-vize.pdf",
+      "exam": "vize",
+      "solutionFile": "exams/archive/2018-vize-cozum.pdf"
+    },
+    {
+      "id": "2018-vize-cozum",
+      "title": "2018 Vize A çözümü",
+      "file": "exams/archive/2018-vize-cozum.pdf",
+      "exam": "vize"
+    },
+    {
+      "id": "2018-final",
+      "title": "2018 Final çözümü",
+      "file": "exams/archive/2018-final.pdf",
+      "exam": "final"
+    },
+    {
+      "id": "quiz-final-derleme",
+      "title": "Kısa sınav ve final derlemesi",
+      "file": "exams/archive/quiz-final-derleme.pdf",
+      "exam": "other"
+    },
+    {
+      "id": "2018-final-with-sol",
+      "title": "2018 Final çözümü · WithSol kopyası",
+      "file": "exams/archive/2018-final-with-sol.pdf",
+      "exam": "final"
+    },
+    {
+      "id": "2018-final-sol",
+      "title": "2018 Final çözümü · Sol kopyası",
+      "file": "exams/archive/2018-final-sol.pdf",
+      "exam": "final"
+    },
+    {
+      "id": "ornek-vize",
+      "title": "Örnek vize · 2024 tekrar dosyası",
+      "file": "exams/archive/ornek-vize.pdf",
+      "exam": "vize",
+      "solutionFile": "exams/archive/ornek-vize-cozum.pdf"
+    },
+    {
+      "id": "ornek-vize-cozum",
+      "title": "Örnek vize çözümü · 2024 tekrar dosyası",
+      "file": "exams/archive/ornek-vize-cozum.pdf",
+      "exam": "vize"
+    },
+    {
+      "id": "2026-final-vpl",
+      "title": "2026 Final · OBS",
+      "file": "exams/archive/2026-final-vpl.pdf",
+      "exam": "final"
+    },
+    {
+      "id": "2025-butunleme",
+      "title": "2025 Bütünleme",
+      "file": "exams/archive/2025-butunleme.pdf",
+      "exam": "butunleme"
+    },
+    {
+      "id": "2025-final",
+      "title": "2025 Final",
+      "file": "exams/archive/2025-final.pdf",
+      "exam": "final"
+    },
+    {
+      "id": "2026-vize",
+      "title": "2026 Vize",
+      "file": "exams/archive/2026-vize.pdf",
+      "exam": "vize"
+    },
+    {
+      "id": "2026-vize-vpl",
+      "title": "2026 Vize · AirportManager",
+      "file": "exams/archive/2026-vize-vpl.pdf",
+      "exam": "vize"
+    },
+    {
+      "id": "2024-quiz-2-cozum",
+      "title": "2024 Kısa sınav 2 çözümü",
+      "file": "exams/archive/2024-quiz-2-cozum.pdf",
+      "exam": "quiz"
+    },
+    {
+      "id": "2024-quiz-2",
+      "title": "2024 Kısa sınav 2",
+      "file": "exams/archive/2024-quiz-2.pdf",
+      "exam": "quiz",
+      "solutionFile": "exams/archive/2024-quiz-2-cozum.pdf"
+    },
+    {
+      "id": "quiz-3",
+      "title": "Kısa sınav 3 · Tarihler",
+      "file": "exams/archive/quiz-3.pdf",
+      "exam": "quiz"
+    }
+  ],
+  "questions": [
+    {
+      "id": "2018-vize-1-1",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2018 Vize A · 1-1",
+      "number": "1-1",
+      "paper": "exams/archive/2018-vize.pdf#page=2",
+      "ref": "2018 Vize A · 1-1 · s. 2",
+      "stem": "True or false? You can only construct a wrapper object from a primitive data type value. You cannot construct using a string representing the numeric value.",
+      "lang": "en",
+      "solution": "Yanlış. Integer.valueOf(\"42\") metinden bir Integer döndürür."
+    },
+    {
+      "id": "2018-vize-1-2",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2018 Vize A · 1-2",
+      "number": "1-2",
+      "paper": "exams/archive/2018-vize.pdf#page=2",
+      "ref": "2018 Vize A · 1-2 · s. 2",
+      "stem": "True or false? In Java String is a class.",
+      "lang": "en",
+      "solution": "Doğru. String, java.lang paketindeki bir sınıftır."
+    },
+    {
+      "id": "2018-vize-1-3",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "kalitim"
+      ],
+      "label": "2018 Vize A · 1-3",
+      "number": "1-3",
+      "paper": "exams/archive/2018-vize.pdf#page=2",
+      "ref": "2018 Vize A · 1-3 · s. 2",
+      "stem": "True or false? Overriding is modifying the definition of a superclass method. Overloading is using the same name of a method but parameter types.",
+      "lang": "en",
+      "solution": "Override üst sınıftaki metodu yeniden tanımlar. Overload için parametre listesi farklı olmalıdır."
+    },
+    {
+      "id": "2018-vize-1-4",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2018 Vize A · 1-4",
+      "number": "1-4",
+      "paper": "exams/archive/2018-vize.pdf#page=2",
+      "ref": "2018 Vize A · 1-4 · s. 2",
+      "stem": "True or false? String s1 = \"CSE 102 Midterm\"; String s2 = \"CSE 102 Midterm\"; String s3 = new String(\"CSE 102 Midterm\"); s1 == s3?",
+      "lang": "en",
+      "solution": "Yanlış. new String ayrı bir nesne oluşturur. İçerik için equals kullanılır."
+    },
+    {
+      "id": "2018-vize-1-5",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "kalitim"
+      ],
+      "label": "2018 Vize A · 1-5",
+      "number": "1-5",
+      "paper": "exams/archive/2018-vize.pdf#page=2",
+      "ref": "2018 Vize A · 1-5 · s. 2",
+      "stem": "True or false? Every class in Java has a superclass. If no superclass is defined, Object is the superclass.",
+      "lang": "en",
+      "solution": "Object sınıfının üst sınıfı yoktur. Diğer sınıflar açık bir üst sınıf belirtmezse olağan sınıf bildirimlerinde Object temel alınır."
+    },
+    {
+      "id": "2018-vize-1-6",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "kalitim"
+      ],
+      "label": "2018 Vize A · 1-6",
+      "number": "1-6",
+      "paper": "exams/archive/2018-vize.pdf#page=2",
+      "ref": "2018 Vize A · 1-6 · s. 2",
+      "stem": "True or false? Like properties and methods, a superclass's constructors are inherited in the subclass.",
+      "lang": "en",
+      "solution": "Yanlış. Kurucular miras alınmaz. Alt sınıf super ile bir üst sınıf kurucusunu çağırabilir."
+    },
+    {
+      "id": "2018-vize-1-7",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "kalitim"
+      ],
+      "label": "2018 Vize A · 1-7",
+      "number": "1-7",
+      "paper": "exams/archive/2018-vize.pdf#page=2",
+      "ref": "2018 Vize A · 1-7 · s. 2",
+      "stem": "True or false? Explicit casting must be used when casting an object from a superclass to a subclass.",
+      "lang": "en",
+      "solution": "Klasik daraltıcı referans dönüşümü açık cast gerektirir. Dönüşümün geçerliliği çalışma anında denetlenir."
+    },
+    {
+      "id": "2018-vize-1-8",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "istisnalar"
+      ],
+      "label": "2018 Vize A · 1-8",
+      "number": "1-8",
+      "paper": "exams/archive/2018-vize.pdf#page=2",
+      "ref": "2018 Vize A · 1-8 · s. 2",
+      "stem": "Use the UML on page 2 to interpret the type relationship. True or false? RuntimeException instanceof NullPointerException",
+      "lang": "en",
+      "solution": "Yanlış. RuntimeException, NullPointerException sınıfının üst türüdür."
+    },
+    {
+      "id": "2018-vize-1-9",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "istisnalar"
+      ],
+      "label": "2018 Vize A · 1-9",
+      "number": "1-9",
+      "paper": "exams/archive/2018-vize.pdf#page=2",
+      "ref": "2018 Vize A · 1-9 · s. 2",
+      "stem": "Use the UML on page 2 to interpret the type relationship. True or false? NullPointerException instanceof ArithmeticException",
+      "lang": "en",
+      "solution": "Yanlış. İki istisna birbirinin alt türü değildir."
+    },
+    {
+      "id": "2018-vize-1-10",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "istisnalar"
+      ],
+      "label": "2018 Vize A · 1-10",
+      "number": "1-10",
+      "paper": "exams/archive/2018-vize.pdf#page=2",
+      "ref": "2018 Vize A · 1-10 · s. 2",
+      "stem": "Use the UML on page 2 to interpret the type relationship. True or false? ArithmeticException instanceof RuntimeException",
+      "lang": "en",
+      "solution": "Doğru. ArithmeticException bir RuntimeException alt türüdür."
+    },
+    {
+      "id": "2018-final-1-1",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "koleksiyonlar"
+      ],
+      "label": "2018 Final çözümü · 1-1",
+      "number": "1-1",
+      "paper": "exams/archive/2018-final.pdf#page=2",
+      "ref": "2018 Final çözümü · 1-1 · s. 2",
+      "stem": "True or false? A Stack is a type of First In First Out data structure.",
+      "lang": "en",
+      "solution": "Yanlış. Yığında son giren ilk çıkar."
+    },
+    {
+      "id": "2018-final-1-2",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "kumeler"
+      ],
+      "label": "2018 Final çözümü · 1-2",
+      "number": "1-2",
+      "paper": "exams/archive/2018-final.pdf#page=2",
+      "ref": "2018 Final çözümü · 1-2 · s. 2",
+      "stem": "True or false? Set is a Collection that allows duplicate elements.",
+      "lang": "en",
+      "solution": "Yanlış. Set eşit elemanları tek kez tutar."
+    },
+    {
+      "id": "2018-final-1-3",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2018 Final çözümü · 1-3",
+      "number": "1-3",
+      "paper": "exams/archive/2018-final.pdf#page=2",
+      "ref": "2018 Final çözümü · 1-3 · s. 2",
+      "stem": "True or false? Given two reference variables t1 and t2, if t1==t2 is true, t1.equals(t2) must also be true.",
+      "lang": "en",
+      "solution": "İki referans aynı ve null dışında bir nesneyi gösteriyorsa equals sözleşmesinin yansıma özelliği gereği doğrudur. İkisi de null ise çağrı istisna üretir."
+    },
+    {
+      "id": "2018-final-1-4",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "kumeler"
+      ],
+      "label": "2018 Final çözümü · 1-4",
+      "number": "1-4",
+      "paper": "exams/archive/2018-final.pdf#page=2",
+      "ref": "2018 Final çözümü · 1-4 · s. 2",
+      "stem": "True or false? The keys must be unique for a HashMap.",
+      "lang": "en",
+      "solution": "Doğru. Aynı anahtara ikinci put mevcut değeri değiştirir."
+    },
+    {
+      "id": "2018-final-1-5",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "koleksiyonlar"
+      ],
+      "label": "2018 Final çözümü · 1-5",
+      "number": "1-5",
+      "paper": "exams/archive/2018-final.pdf#page=2",
+      "ref": "2018 Final çözümü · 1-5 · s. 2",
+      "stem": "True or false? The size of an ArrayList can grow and shrink at runtime.",
+      "lang": "en",
+      "solution": "Doğru. Ekleme ve çıkarma işlemleriyle size değişir."
+    },
+    {
+      "id": "2018-vize-1-11",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "kalitim"
+      ],
+      "label": "2018 Vize A · 1-11",
+      "number": "1-11",
+      "paper": "exams/archive/2018-vize.pdf#page=3",
+      "ref": "2018 Vize A · 1-11 · s. 3",
+      "stem": "The keyword super can be used to do which of the following: a. To override a superclass method b. To overload a superclass method c. To convert an object to an object of the superclass type d. To call a superclass method e. All of the above",
+      "lang": "en",
+      "solution": "D. super ile üst sınıftaki metot çağrılabilir."
+    },
+    {
+      "id": "2018-vize-1-12",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2018 Vize A · 1-12",
+      "number": "1-12",
+      "paper": "exams/archive/2018-vize.pdf#page=3",
+      "ref": "2018 Vize A · 1-12 · s. 3",
+      "stem": "Which of the following about the replace method is true: a. It is a method in the String class. b. It changes the String object to a new value c. It is a void type (it returns nothing) d. If the character to be replaced is not found, it throws an Exception e. All of the above",
+      "lang": "en",
+      "solution": "A. String.replace bir String döndürür ve kaynak dizgeyi değiştirmez."
+    },
+    {
+      "id": "2018-vize-1-13",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "soyutlama"
+      ],
+      "label": "2018 Vize A · 1-13",
+      "number": "1-13",
+      "paper": "exams/archive/2018-vize.pdf#page=3",
+      "ref": "2018 Vize A · 1-13 · s. 3",
+      "stem": "In order to use the java.util.Arrays.sort(array) method to sort an array, the elements in the array must be instances of which of the following: a. Sortable<E> b. Arrays<E> c. Integer<E> d. Number<E> e. Comparable<E>",
+      "lang": "en",
+      "solution": "E. Karşılaştırıcı verilmeden sıralanan nesneler doğal sıralama için Comparable uygular."
+    },
+    {
+      "id": "2018-vize-1-14",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2018 Vize A · 1-14",
+      "number": "1-14",
+      "paper": "exams/archive/2018-vize.pdf#page=3",
+      "ref": "2018 Vize A · 1-14 · s. 3",
+      "stem": "A String can be constructed in all of the following ways except: a. String a = String(\"Choose me\"); b. String b = new String(\"No, choose me\"); c. String c = \"I am correct\"; d. String d = new String(); e. All of these can be used",
+      "lang": "en",
+      "solution": "A. Kurucu çağrısı için new gerekir."
+    },
+    {
+      "id": "2018-vize-1-15",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "soyutlama"
+      ],
+      "label": "2018 Vize A · 1-15",
+      "number": "1-15",
+      "paper": "exams/archive/2018-vize.pdf#page=3",
+      "ref": "2018 Vize A · 1-15 · s. 3",
+      "stem": "Which of the following statements is not true a. A non-abstract class can have an abstract superclass b. A non-abstract class can have an non-abstract superclass c. An abstract class can have an abstract superclass d. An abstract class can have a non-abstract superclass e. All are true",
+      "lang": "en",
+      "solution": "E. Soyutluk her iki sınıf için de bağımsız seçilebilir. Somut alt sınıf miras aldığı soyut metotları gerçekleştirmelidir."
+    },
+    {
+      "id": "2018-final-1-6",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "siralama"
+      ],
+      "label": "2018 Final çözümü · 1-6",
+      "number": "1-6",
+      "paper": "exams/archive/2018-final.pdf#page=2",
+      "ref": "2018 Final çözümü · 1-6 · s. 2",
+      "stem": "Which of the following sorting algorithms is considered “slowest” in the average case? a. Merge Sort b. Quick Sort c. Bubble Sort d. All of these are the same complexity",
+      "lang": "en",
+      "solution": "C. Bubble Sort ortalama karesel süre alır. Diğer iki algoritmanın ortalama süresi O(n log n) olur."
+    },
+    {
+      "id": "2018-final-1-7",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "ozyineleme"
+      ],
+      "label": "2018 Final çözümü · 1-7",
+      "number": "1-7",
+      "paper": "exams/archive/2018-final.pdf#page=2",
+      "ref": "2018 Final çözümü · 1-7 · s. 2",
+      "stem": "All of the following are parts of a well-written recursive method except: a. Recursive Call b. Iteration c. Base Case d. Convergence",
+      "lang": "en",
+      "solution": "B. Özyineleme bir döngü gerektirmez."
+    },
+    {
+      "id": "2018-final-1-8",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "istisnalar"
+      ],
+      "label": "2018 Final çözümü · 1-8",
+      "number": "1-8",
+      "paper": "exams/archive/2018-final.pdf#page=2",
+      "ref": "2018 Final çözümü · 1-8 · s. 2",
+      "stem": "Blocks of code that begin with which of the following keywords will always execute? a. catch b. if c. while d. finally e. All of the above",
+      "lang": "en",
+      "solution": "D. Normal denetim akışında try bloğundan çıkarken finally çalışır."
+    },
+    {
+      "id": "2018-final-1-9",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "soyutlama"
+      ],
+      "label": "2018 Final çözümü · 1-9",
+      "number": "1-9",
+      "paper": "exams/archive/2018-final.pdf#page=2",
+      "ref": "2018 Final çözümü · 1-9 · s. 2",
+      "stem": "Which of the following can have abstract methods? a. Abstract classes b. Non-abstract classes c. Interfaces d. A and C e. All of these must have abstract methods",
+      "lang": "en",
+      "solution": "D. Hem soyut sınıf hem de arayüz soyut metot bildirebilir."
+    },
+    {
+      "id": "2018-final-1-10",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2018 Final çözümü · 1-10",
+      "number": "1-10",
+      "paper": "exams/archive/2018-final.pdf#page=2",
+      "ref": "2018 Final çözümü · 1-10 · s. 2",
+      "stem": "Which of the following is a valid identifier in Java? a. *oftheShow b. 2BorNot2B c. true d. int e. None of these are valid identifiers",
+      "lang": "en",
+      "solution": "E. İlk ad özel işaretle, ikincisi rakamla başlar. true bir sabit, int bir anahtar sözcüktür."
+    },
+    {
+      "id": "2018-vize-1-16-20",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "istisnalar",
+        "kalitim",
+        "soyutlama"
+      ],
+      "label": "2018 Vize A · 1-16-20",
+      "number": "1-16-20",
+      "paper": "exams/archive/2018-vize.pdf#page=3",
+      "ref": "2018 Vize A · 1-16-20 · s. 3",
+      "stem": "Riskli blok, istisna işleyici, her iki akışta çalışan blok, alt sınıf bildirimi ve arayüz uygulamasını catch, finally, implements, extends, try ile eşleştir.",
+      "lang": "tr",
+      "solution": "try, catch, finally, extends, implements."
+    },
+    {
+      "id": "2018-vize-2",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "istisnalar"
+      ],
+      "label": "2018 Vize A · 2",
+      "number": "2",
+      "paper": "exams/archive/2018-vize.pdf#page=4",
+      "ref": "2018 Vize A · 2 · s. 4",
+      "stem": "PDF’deki Section 2 kodunda bölme ve istisna işleme adımlarını izleyip çıktıyı yaz.",
+      "lang": "tr"
+    },
+    {
+      "id": "2018-vize-3a",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "ozyineleme"
+      ],
+      "label": "2018 Vize A · 3a",
+      "number": "3a",
+      "paper": "exams/archive/2018-vize.pdf#page=5",
+      "ref": "2018 Vize A · 3a · s. 5",
+      "stem": "Özyinelemeli repeatChar(char c, int n) metodunu yaz. Sonuç c karakterinin n kez tekrarı olsun.",
+      "lang": "tr",
+      "solution": "n sıfırken boş dizge döndür. Diğer durumlarda c + repeatChar(c, n - 1) döndür."
+    },
+    {
+      "id": "2018-vize-3b",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "ozyineleme"
+      ],
+      "label": "2018 Vize A · 3b",
+      "number": "3b",
+      "paper": "exams/archive/2018-vize.pdf#page=5",
+      "ref": "2018 Vize A · 3b · s. 5",
+      "stem": "repeatString(String s, int ns) metodunu özyinelemeli yaz. s içindeki her karakteri ns içindeki karşılık gelen basamak kadar tekrarla. repeatChar kullanabilirsin.",
+      "lang": "tr"
+    },
+    {
+      "id": "2018-vize-4",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "nesneler",
+        "kalitim",
+        "soyutlama"
+      ],
+      "label": "2018 Vize A · 4",
+      "number": "4",
+      "paper": "exams/archive/2018-vize.pdf#page=6",
+      "ref": "2018 Vize A · 4 · s. 6",
+      "stem": "Draw a UML class diagram and write the java classes for the following system: 1. Classes a. A Bank has Staff and Accounts b. Staff can be Manager, Teller, or Security or they can just be a Staff c. Account must be either a Debit or Investment (Hint: we can not create an Account object) 2. Properties a. Staff has a name, age, and salary. Age and salary must both be positive. b. Manager has a count of employees under them. This number must be non-negative. c. An Account has an account number and an amount. The amount in the account must be non-negative. d. Investment has a decimal interest rate property. Interest rate must be between 0 exclusive and 1 inclusive (i.e. (0, 1]). If the interest rate is 5%, this value will be stored as 0.05. 3. Operations a. Staff has a getRaise() method that takes an integer parameter. This integer must be between 1 and 100. and represents the percentage increase in their salary. It should set the salary to the calculated amount. b. Manager has an hireStaff() method that increments the count of employees by one and a fireStaff() method that decrements the count of employees by one. c. Account has a withdraw() method that takes a decimal parameter. If there are enough funds in the account, it decreases the amount. If there are not enough funds, it throws an Exception. d. Account has a deposit() method that takes a decimal parameter. It adds to the funds in the account. If the amount passed is negative, an Exception should be thrown. e. Investment has an accrueInterest() method that increases the amount using the interest rate.",
+      "lang": "en"
+    },
+    {
+      "id": "ornek-vize-4",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "nesneler",
+        "kalitim",
+        "soyutlama"
+      ],
+      "label": "Örnek vize · 2024 tekrar dosyası · 4",
+      "number": "4",
+      "paper": "exams/archive/ornek-vize.pdf#page=5",
+      "ref": "Örnek vize · 2024 tekrar dosyası · 4 · s. 5",
+      "stem": "Örnek vizedeki Bank.java görevinde tüm sınıfları tek dosyada tanımla. PDF’deki UML ve işlem koşullarına göre Staff ve Account hiyerarşilerini kur, verilen sınıf başlıklarını tamamla.",
+      "lang": "tr"
+    },
+    {
+      "id": "2018-final-1-11-15",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "siralama"
+      ],
+      "label": "2018 Final çözümü · 1-11-15",
+      "number": "1-11-15",
+      "paper": "exams/archive/2018-final.pdf#page=3",
+      "ref": "2018 Final çözümü · 1-11-15 · s. 3",
+      "stem": "O(log n), O(n²), O(2ⁿ), O(n³), O(n) karmaşıklıklarını küçükten büyüğe sırala.",
+      "lang": "tr",
+      "solution": "Logaritmik, doğrusal, karesel, kübik, üstel."
+    },
+    {
+      "id": "2018-final-2a",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "kumeler"
+      ],
+      "label": "2018 Final çözümü · 2a",
+      "number": "2a",
+      "paper": "exams/archive/2018-final.pdf#page=3",
+      "ref": "2018 Final çözümü · 2a · s. 3",
+      "stem": "En fazla 99 öğrenciyi numaralarıyla bulup notlarını izlemek istiyoruz. Sıra önemsiz. Veri yapını iki üç cümleyle gerekçelendir.",
+      "lang": "tr",
+      "solution": "Map ile öğrenci numarasını öğrenci kaydına bağla. Arama için listedeki tüm öğrencileri gezmen gerekmez."
+    },
+    {
+      "id": "2018-final-2b",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "koleksiyonlar"
+      ],
+      "label": "2018 Final çözümü · 2b",
+      "number": "2b",
+      "paper": "exams/archive/2018-final.pdf#page=3",
+      "ref": "2018 Final çözümü · 2b · s. 3",
+      "stem": "Danışmanını bekleyen en fazla 60 öğrenci var. Yeni gelen sona ekleniyor, en uzun süredir bekleyen ilk giriyor. Hangi veri yapısını seçersin? Gerekçelendir.",
+      "lang": "tr",
+      "solution": "FIFO kuyruğunda sona ekleme ve baştan çıkarma bekleme sırasını korur."
+    },
+    {
+      "id": "2018-final-3",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "siralama"
+      ],
+      "label": "2018 Final çözümü · 3",
+      "number": "3",
+      "paper": "exams/archive/2018-final.pdf#page=4",
+      "ref": "2018 Final çözümü · 3 · s. 4",
+      "stem": "PDF’de Section 3 altında gösterilen kodun Big O karmaşıklığını bul.",
+      "lang": "tr",
+      "solution": "Çözümde verilen üst sınır O(n²)."
+    },
+    {
+      "id": "2018-final-4",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "ozyineleme",
+        "siralama"
+      ],
+      "label": "2018 Final çözümü · 4",
+      "number": "4",
+      "paper": "exams/archive/2018-final.pdf#page=4",
+      "ref": "2018 Final çözümü · 4 · s. 4",
+      "stem": "calculateInterest(double p, double r, int m) ile aylık bileşik faiz sonunda ödenecek tutarı hesapla. Her ay güncel anaparaya r oranını uygula. Sabit zamanda çözüm için ek puan var.",
+      "lang": "tr",
+      "solution": "return p * Math.pow(1 + r, m);"
+    },
+    {
+      "id": "2018-final-5",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "nesneler",
+        "kalitim",
+        "koleksiyonlar"
+      ],
+      "label": "2018 Final çözümü · 5",
+      "number": "5",
+      "paper": "exams/archive/2018-final.pdf#page=5",
+      "ref": "2018 Final çözümü · 5 · s. 5",
+      "stem": "Draw a UML class diagram and write the java classes for the following system. Also, draw other UML diagrams that are requested. You may use the empty space provided below for any additional classes you feel are necessary. 1. Classes and Properties a. A Product has a numerical ID, Name, Description, and price b. Food is a type of Product that also has Calories, Fat, and Carbs c. Clothing is a type of Product that has a Style and Size d. A Customer has a Name, Phone Number, Address, and Birthdate e. A Customer will have a Cart that will contain Products they want to purchase 2. Operations a. Product has a discount() method that takes an double parameter. This double must be between 0.01 and 1. and represents the percentage decrease in the price of the product. It should return the calculated amount. It should NOT change the price of the item. b. Cart has an addProduct() method that takes a Product and an integer count parameter. This will add the number of Products to the customer’s Cart. UML: Draw a UML Sequence Diagram showing how a Customer will add a Product to their Cart. (NOTE: Sequence diagrams not discussed in 2019 semester) c. Cart has an removeProduct() method that takes a Product parameter. It will remove all Products of the parameter type from the Cart. If the Product is not found in the Cart, this method will throw a ProductNotFound Exception. UML: Draw a UML Activity Diagram showing the process flow for the removeProduct method. d. Cart has a clearCart() method that takes no parameter. It removes all Products from the Cart. e. Cart has a checkout() method that displays (prints) all Products in the Cart, their individual counts and prices, and a total amount due. f. Cart has a confirmCheckout() method that removes all Products from the Cart and returns the total amount due.",
+      "lang": "en"
+    },
+    {
+      "id": "2018-final-6",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2018 Final çözümü · 6",
+      "number": "6",
+      "paper": "exams/archive/2018-final.pdf#page=9",
+      "ref": "2018 Final çözümü · 6 · s. 9",
+      "stem": "1. Draw the UML class diagram for your group’s project. 2. Draw one of the other UML diagrams your group created for the Project Design Report. Identify what type of diagram you choose to draw. 3. Identify one of the major classes or methods you were primarily responsible for. Write a short summary of the purpose for and the technical details of this class/method. 4. Identify one disagreement or difficulty that your group had concerning the appropriate way to design or implement the system. How was this resolved?",
+      "lang": "en"
+    },
+    {
+      "id": "2024-quiz-2-cozum-1",
+      "type": "open",
+      "group": "quiz",
+      "exam": "quiz",
+      "topics": [
+        "kalitim",
+        "soyutlama"
+      ],
+      "label": "2024 Kısa sınav 2 çözümü · 1",
+      "number": "1",
+      "paper": "exams/archive/2024-quiz-2-cozum.pdf#page=1",
+      "ref": "2024 Kısa sınav 2 çözümü · 1 · s. 1",
+      "stem": "Use the UML on page 1. Assume no explicit constructors. Which of the above can have abstract methods? Choose from ClassA–ClassE, InterfaceF or None.",
+      "lang": "en"
+    },
+    {
+      "id": "2024-quiz-2-cozum-2",
+      "type": "open",
+      "group": "quiz",
+      "exam": "quiz",
+      "topics": [
+        "kalitim",
+        "soyutlama"
+      ],
+      "label": "2024 Kısa sınav 2 çözümü · 2",
+      "number": "2",
+      "paper": "exams/archive/2024-quiz-2-cozum.pdf#page=1",
+      "ref": "2024 Kısa sınav 2 çözümü · 2 · s. 1",
+      "stem": "Use the UML on page 1. Assume no explicit constructors. Which of the above can have non-abstract methods? Choose from ClassA–ClassE, InterfaceF or None.",
+      "lang": "en"
+    },
+    {
+      "id": "2024-quiz-2-cozum-3",
+      "type": "open",
+      "group": "quiz",
+      "exam": "quiz",
+      "topics": [
+        "kalitim",
+        "soyutlama"
+      ],
+      "label": "2024 Kısa sınav 2 çözümü · 3",
+      "number": "3",
+      "paper": "exams/archive/2024-quiz-2-cozum.pdf#page=1",
+      "ref": "2024 Kısa sınav 2 çözümü · 3 · s. 1",
+      "stem": "Use the UML on page 1. Assume no explicit constructors. Which of the above can have the following constructor? public __________() { super(); } Choose from ClassA–ClassE, InterfaceF or None.",
+      "lang": "en"
+    },
+    {
+      "id": "2024-quiz-2-cozum-4",
+      "type": "open",
+      "group": "quiz",
+      "exam": "quiz",
+      "topics": [
+        "kalitim",
+        "soyutlama"
+      ],
+      "label": "2024 Kısa sınav 2 çözümü · 4",
+      "number": "4",
+      "paper": "exams/archive/2024-quiz-2-cozum.pdf#page=1",
+      "ref": "2024 Kısa sınav 2 çözümü · 4 · s. 1",
+      "stem": "Use the UML on page 1. Assume no explicit constructors. Which of the above can be used in the following line? _________ myObject = new _____________(); Choose from ClassA–ClassE, InterfaceF or None.",
+      "lang": "en"
+    },
+    {
+      "id": "2024-quiz-2-cozum-5",
+      "type": "open",
+      "group": "quiz",
+      "exam": "quiz",
+      "topics": [
+        "kalitim",
+        "soyutlama"
+      ],
+      "label": "2024 Kısa sınav 2 çözümü · 5",
+      "number": "5",
+      "paper": "exams/archive/2024-quiz-2-cozum.pdf#page=1",
+      "ref": "2024 Kısa sınav 2 çözümü · 5 · s. 1",
+      "stem": "Use the UML on page 1. Assume no explicit constructors. Which of the above can be used in the following line? Object myObject = new _____________(); Choose from ClassA–ClassE, InterfaceF or None.",
+      "lang": "en"
+    },
+    {
+      "id": "2024-quiz-2-cozum-6",
+      "type": "open",
+      "group": "quiz",
+      "exam": "quiz",
+      "topics": [
+        "kalitim",
+        "soyutlama"
+      ],
+      "label": "2024 Kısa sınav 2 çözümü · 6",
+      "number": "6",
+      "paper": "exams/archive/2024-quiz-2-cozum.pdf#page=1",
+      "ref": "2024 Kısa sınav 2 çözümü · 6 · s. 1",
+      "stem": "Use the UML on page 1. Assume no explicit constructors. Which of the above can be used in the following line? _________ myObject = new Object(); Choose from ClassA–ClassE, InterfaceF or None.",
+      "lang": "en"
+    },
+    {
+      "id": "2024-quiz-2-cozum-7",
+      "type": "open",
+      "group": "quiz",
+      "exam": "quiz",
+      "topics": [
+        "kalitim",
+        "soyutlama"
+      ],
+      "label": "2024 Kısa sınav 2 çözümü · 7",
+      "number": "7",
+      "paper": "exams/archive/2024-quiz-2-cozum.pdf#page=2",
+      "ref": "2024 Kısa sınav 2 çözümü · 7 · s. 2",
+      "stem": "Use the UML on page 1. Assume no explicit constructors. Which of the above can be used in the following line? _________ myObject = new ClassD(); Choose from ClassA–ClassE, InterfaceF or None.",
+      "lang": "en"
+    },
+    {
+      "id": "2024-quiz-2-cozum-8",
+      "type": "open",
+      "group": "quiz",
+      "exam": "quiz",
+      "topics": [
+        "kalitim",
+        "soyutlama"
+      ],
+      "label": "2024 Kısa sınav 2 çözümü · 8",
+      "number": "8",
+      "paper": "exams/archive/2024-quiz-2-cozum.pdf#page=2",
+      "ref": "2024 Kısa sınav 2 çözümü · 8 · s. 2",
+      "stem": "Use the UML on page 1. Assume no explicit constructors. Which of the above can be used in the following line? _________ myObject = new ClassE(); Choose from ClassA–ClassE, InterfaceF or None.",
+      "lang": "en"
+    },
+    {
+      "id": "2024-quiz-2-cozum-9",
+      "type": "open",
+      "group": "quiz",
+      "exam": "quiz",
+      "topics": [
+        "kalitim",
+        "soyutlama"
+      ],
+      "label": "2024 Kısa sınav 2 çözümü · 9",
+      "number": "9",
+      "paper": "exams/archive/2024-quiz-2-cozum.pdf#page=2",
+      "ref": "2024 Kısa sınav 2 çözümü · 9 · s. 2",
+      "stem": "Use the UML on page 1. Assume no explicit constructors. Which of the above can be used in the following line? _________ myObject = new ClassB(); Choose from ClassA–ClassE, InterfaceF or None.",
+      "lang": "en"
+    },
+    {
+      "id": "2024-quiz-2-cozum-10",
+      "type": "open",
+      "group": "quiz",
+      "exam": "quiz",
+      "topics": [
+        "kalitim",
+        "soyutlama"
+      ],
+      "label": "2024 Kısa sınav 2 çözümü · 10",
+      "number": "10",
+      "paper": "exams/archive/2024-quiz-2-cozum.pdf#page=2",
+      "ref": "2024 Kısa sınav 2 çözümü · 10 · s. 2",
+      "stem": "Use the UML on page 1. Assume no explicit constructors. Which of the above can be used in the following line? _________[] myArray = new ___________[10]; Choose from ClassA–ClassE, InterfaceF or None.",
+      "lang": "en"
+    },
+    {
+      "id": "2025-final-1",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "jenerikler"
+      ],
+      "label": "2025 Final · 1",
+      "number": "1",
+      "paper": "exams/archive/2025-final.pdf#page=1",
+      "ref": "2025 Final · 1 · s. 1",
+      "stem": "Doğru mu, yanlış mı? ArrayList<int> list = new ArrayList<int>(); satırı derleme hatası verir.",
+      "lang": "tr",
+      "solution": "Doğru. Tür argümanı Integer olabilir, int olamaz."
+    },
+    {
+      "id": "2025-final-2",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "soyutlama"
+      ],
+      "label": "2025 Final · 2",
+      "number": "2",
+      "paper": "exams/archive/2025-final.pdf#page=1",
+      "ref": "2025 Final · 2 · s. 1",
+      "stem": "Doğru mu, yanlış mı? Soyut sınıf hiçbir zaman somut metot içermez.",
+      "lang": "tr",
+      "solution": "Yanlış. Gövdeli metot içerebilir."
+    },
+    {
+      "id": "2025-final-3",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "koleksiyonlar"
+      ],
+      "label": "2025 Final · 3",
+      "number": "3",
+      "paper": "exams/archive/2025-final.pdf#page=1",
+      "ref": "2025 Final · 3 · s. 1",
+      "stem": "Doğru mu, yanlış mı? Kuyruk son giren ilk çıkar yapısıdır.",
+      "lang": "tr",
+      "solution": "Yanlış. Standart FIFO kuyruğunda ilk giren ilk çıkar."
+    },
+    {
+      "id": "2025-final-4",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2025 Final · 4",
+      "number": "4",
+      "paper": "exams/archive/2025-final.pdf#page=2",
+      "ref": "2025 Final · 4 · s. 2",
+      "stem": "Doğru mu, yanlış mı? Bir sınıftan nesne oluşturmak için kurucu gerekmez.",
+      "lang": "tr",
+      "solution": "Yanlış. new ifadesiyle nesne oluşturulduğunda kurucu çalışır."
+    },
+    {
+      "id": "2025-final-5",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "kalitim"
+      ],
+      "label": "2025 Final · 5",
+      "number": "5",
+      "paper": "exams/archive/2025-final.pdf#page=2",
+      "ref": "2025 Final · 5 · s. 2",
+      "stem": "Doğru mu, yanlış mı? Object.toString() nesnenin String gösterimini döndürür ve nesne println(Object) çağrısına verilince bu metot kullanılır.",
+      "lang": "tr",
+      "solution": "Doğru. Gerçek nesnenin toString uygulaması seçilir."
+    },
+    {
+      "id": "2025-final-6",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "kalitim",
+        "soyutlama"
+      ],
+      "label": "2025 Final · 6",
+      "number": "6",
+      "paper": "exams/archive/2025-final.pdf#page=2",
+      "ref": "2025 Final · 6 · s. 2",
+      "stem": "Sayfa 2’deki beş tanımı Override, Overload, Interface, Abstract Class ve Non-Abstract Class terimleriyle eşleştir.",
+      "lang": "tr",
+      "solution": "Sınav anahtarındaki sıra Override, Interface, Overload, Abstract Class, Non-Abstract Class. Güncel Java arayüzlerinde default ve static gövdeli metotlar da bulunabilir."
+    },
+    {
+      "id": "2025-final-7",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2025 Final · 7",
+      "number": "7",
+      "paper": "exams/archive/2025-final.pdf#page=3",
+      "ref": "2025 Final · 7 · s. 3",
+      "stem": "Sayfa 3’teki ortak kodun boşluklarını 3. sayfada Soru 7 için gösterilen çıktıyı üretecek türler ve başlangıç değerleriyle doldur. Kod derlenmeli ve hatasız çalışmalı.",
+      "lang": "tr"
+    },
+    {
+      "id": "2025-final-8",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2025 Final · 8",
+      "number": "8",
+      "paper": "exams/archive/2025-final.pdf#page=4",
+      "ref": "2025 Final · 8 · s. 4",
+      "stem": "Sayfa 3’teki ortak kodun boşluklarını 4. sayfada Soru 8 için gösterilen çıktıyı üretecek türler ve başlangıç değerleriyle doldur. Kod derlenmeli ve hatasız çalışmalı.",
+      "lang": "tr"
+    },
+    {
+      "id": "2025-final-9",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "nesneler",
+        "kalitim"
+      ],
+      "label": "2025 Final · 9",
+      "number": "9",
+      "paper": "exams/archive/2025-final.pdf#page=4",
+      "ref": "2025 Final · 9 · s. 4",
+      "stem": "7 ve 8. soruların çıktıları için özel bir sınıf gerekiyorsa sınıfı ve gerekli metotları yaz. Gerekmiyorsa “No Extra Classes” yaz.",
+      "lang": "tr"
+    },
+    {
+      "id": "2025-final-vpl",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "jenerikler",
+        "kumeler",
+        "istisnalar"
+      ],
+      "label": "2025 Final · vpl",
+      "number": "vpl",
+      "paper": "exams/archive/2025-final.pdf#page=5",
+      "ref": "2025 Final · vpl · s. 5",
+      "stem": "Dictionary.java içinde anahtar ve değer türleri parametreli iki sözlük sürümü yaz. get, update, copy, keys ve toString metotlarını gerçekleştir. Eksik anahtarda RuntimeException alt türü KeyNotFoundException fırlat. Her sürümün izin verilen import listesi için s. 6’ya bak.",
+      "lang": "tr"
+    },
+    {
+      "id": "2025-butunleme-1",
+      "type": "open",
+      "group": "butunleme",
+      "exam": "butunleme",
+      "topics": [
+        "jenerikler"
+      ],
+      "label": "2025 Bütünleme · 1",
+      "number": "1",
+      "paper": "exams/archive/2025-butunleme.pdf#page=1",
+      "ref": "2025 Bütünleme · 1 · s. 1",
+      "stem": "ArrayList<String> list = new ArrayList<String>(); ve ArrayList<int> list = new ArrayList<int>(); bildirimlerinden hangileri derleme hatası verir?",
+      "lang": "tr",
+      "solution": "Yalnızca ikincisi. int bir referans türü değildir."
+    },
+    {
+      "id": "2025-butunleme-2",
+      "type": "open",
+      "group": "butunleme",
+      "exam": "butunleme",
+      "topics": [
+        "soyutlama"
+      ],
+      "label": "2025 Bütünleme · 2",
+      "number": "2",
+      "paper": "exams/archive/2025-butunleme.pdf#page=1",
+      "ref": "2025 Bütünleme · 2 · s. 1",
+      "stem": "Soyut sınıf için soyut ve somut metot bulundurma zorunluluğu, yasağı veya olanağı bildiren seçeneklerden tüm doğruları seç.",
+      "lang": "tr",
+      "solution": "Hem soyut hem somut metot içerebilir. İkisi de zorunlu değildir."
+    },
+    {
+      "id": "2025-butunleme-3",
+      "type": "open",
+      "group": "butunleme",
+      "exam": "butunleme",
+      "topics": [
+        "koleksiyonlar"
+      ],
+      "label": "2025 Bütünleme · 3",
+      "number": "3",
+      "paper": "exams/archive/2025-butunleme.pdf#page=2",
+      "ref": "2025 Bütünleme · 3 · s. 2",
+      "stem": "Başka veri yapısı kullanmadan hangileriyle Queue yazılabilir? ArrayList, Array, LinkedList, HashSet, HashMap, Stack, TreeSet, TreeMap veya hiçbiri.",
+      "lang": "tr",
+      "solution": "Sınav anahtarı ArrayList, Array ve LinkedList seçeneklerini kabul ediyor."
+    },
+    {
+      "id": "2025-butunleme-4",
+      "type": "open",
+      "group": "butunleme",
+      "exam": "butunleme",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2025 Bütünleme · 4",
+      "number": "4",
+      "paper": "exams/archive/2025-butunleme.pdf#page=2",
+      "ref": "2025 Bütünleme · 4 · s. 2",
+      "stem": "Kurucular hakkında doğru olanları seç. Açıkça tanımlanmazsa varsayılan kurucu sağlanır. Kurucu nesne oluşturmada kullanılır. Her sınıfın parametresiz kurucusu vardır. Kurucu sınıfla aynı adı taşır. Her sınıfın tam bir kurucusu vardır.",
+      "lang": "tr",
+      "solution": "Birinci, ikinci ve dördüncü ifadeler."
+    },
+    {
+      "id": "2025-butunleme-5",
+      "type": "open",
+      "group": "butunleme",
+      "exam": "butunleme",
+      "topics": [
+        "kalitim"
+      ],
+      "label": "2025 Bütünleme · 5",
+      "number": "5",
+      "paper": "exams/archive/2025-butunleme.pdf#page=3",
+      "ref": "2025 Bütünleme · 5 · s. 3",
+      "stem": "Sayfa 3’teki Exam ve FinalExam kodu neden derlenmiyor?",
+      "lang": "tr",
+      "solution": "Exam yalnızca String alan bir kurucu sunuyor. FinalExam parametresiz üst sınıf kurucusunu çağırmaya çalışıyor."
+    },
+    {
+      "id": "2025-butunleme-6",
+      "type": "open",
+      "group": "butunleme",
+      "exam": "butunleme",
+      "topics": [
+        "kalitim"
+      ],
+      "label": "2025 Bütünleme · 6",
+      "number": "6",
+      "paper": "exams/archive/2025-butunleme.pdf#page=3",
+      "ref": "2025 Bütünleme · 6 · s. 3",
+      "stem": "Soru 5’teki kodun mevcut satırlarını değiştirmeden boşlukları doldurup derleme hatasını gider.",
+      "lang": "tr"
+    },
+    {
+      "id": "2025-butunleme-7",
+      "type": "open",
+      "group": "butunleme",
+      "exam": "butunleme",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2025 Bütünleme · 7",
+      "number": "7",
+      "paper": "exams/archive/2025-butunleme.pdf#page=4",
+      "ref": "2025 Bütünleme · 7 · s. 4",
+      "stem": "Sayfa 4’teki dört öğrenci yalnızca String veya kendi yazdıkları Butunleme sınıfını kullanabiliyor. Çıktılara göre hangisi ek bir sınıf yazmış olmalı?",
+      "lang": "tr",
+      "solution": "Birinci öğrenci."
+    },
+    {
+      "id": "2025-butunleme-8",
+      "type": "open",
+      "group": "butunleme",
+      "exam": "butunleme",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2025 Bütünleme · 8",
+      "number": "8",
+      "paper": "exams/archive/2025-butunleme.pdf#page=5",
+      "ref": "2025 Bütünleme · 8 · s. 5",
+      "stem": "Sayfa 4’teki 1. öğrencinin çıktısını üretecek kod için yalnızca boşluklara gelecek ifadeleri yaz.",
+      "lang": "tr"
+    },
+    {
+      "id": "2025-butunleme-9",
+      "type": "open",
+      "group": "butunleme",
+      "exam": "butunleme",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2025 Bütünleme · 9",
+      "number": "9",
+      "paper": "exams/archive/2025-butunleme.pdf#page=5",
+      "ref": "2025 Bütünleme · 9 · s. 5",
+      "stem": "Sayfa 4’teki 2. öğrencinin çıktısını üretecek kod için yalnızca boşluklara gelecek ifadeleri yaz.",
+      "lang": "tr"
+    },
+    {
+      "id": "2025-butunleme-10",
+      "type": "open",
+      "group": "butunleme",
+      "exam": "butunleme",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2025 Bütünleme · 10",
+      "number": "10",
+      "paper": "exams/archive/2025-butunleme.pdf#page=5",
+      "ref": "2025 Bütünleme · 10 · s. 5",
+      "stem": "Sayfa 4’teki 3. öğrencinin çıktısını üretecek kod için yalnızca boşluklara gelecek ifadeleri yaz.",
+      "lang": "tr"
+    },
+    {
+      "id": "2025-butunleme-11",
+      "type": "open",
+      "group": "butunleme",
+      "exam": "butunleme",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2025 Bütünleme · 11",
+      "number": "11",
+      "paper": "exams/archive/2025-butunleme.pdf#page=6",
+      "ref": "2025 Bütünleme · 11 · s. 6",
+      "stem": "Sayfa 4’teki 4. öğrencinin çıktısını üretecek kod için yalnızca boşluklara gelecek ifadeleri yaz.",
+      "lang": "tr"
+    },
+    {
+      "id": "2025-butunleme-12",
+      "type": "open",
+      "group": "butunleme",
+      "exam": "butunleme",
+      "topics": [
+        "nesneler",
+        "kalitim"
+      ],
+      "label": "2025 Bütünleme · 12",
+      "number": "12",
+      "paper": "exams/archive/2025-butunleme.pdf#page=6",
+      "ref": "2025 Bütünleme · 12 · s. 6",
+      "stem": "Butunleme sınıfını kullanan öğrenciler için olası bir gerçekleştirim yaz. Farklı sürümler gerekiyorsa yorumlarda hangi öğrenciye ait olduklarını belirt.",
+      "lang": "tr"
+    },
+    {
+      "id": "2025-butunleme-vpl",
+      "type": "open",
+      "group": "butunleme",
+      "exam": "butunleme",
+      "topics": [
+        "jenerikler",
+        "kumeler",
+        "istisnalar"
+      ],
+      "label": "2025 Bütünleme · vpl",
+      "number": "vpl",
+      "paper": "exams/archive/2025-butunleme.pdf#page=7",
+      "ref": "2025 Bütünleme · vpl · s. 7",
+      "stem": "University.java içinde ad alan ve adsız kurucular ile getName, register, grade, students, transcript ve toString metotlarını yaz. Kayıtsız öğrenci ve eksik ders için farklı istisnalar kullan. Henüz girilmemiş notu N/A göster. Çıktı biçimi için s. 8’e bak.",
+      "lang": "tr"
+    },
+    {
+      "id": "2026-final-vpl-1",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "kumeler",
+        "jenerikler",
+        "istisnalar"
+      ],
+      "label": "2026 Final · OBS · 1",
+      "number": "1",
+      "paper": "exams/archive/2026-final-vpl.pdf#page=1",
+      "ref": "2026 Final · OBS · 1 · s. 1",
+      "stem": "We will be simulating the OBS system. To assist, you will need to implement a Grades class that takes three Generic types. The first is the type for Student objects, the second is the Course type, and the third is the Grade type. This allows the same class to be used in different ways — for example, identifying students by name or student IDs or using numeric scores or grade letters for grades. Methods: 1. addStudent(student) — Registers a student in the system with no courses. Though, if the student already exists, does nothing (i.e. does not remove them from any courses). Returns none. 2. addCourse(student, course) — Enrolls a student in a course with no grade assigned yet. Automatically adds the student to the system if not already registered. Returns none. 3. setGrade(student, course, grade) — Assigns or updates a grade for a student in a course. Automatically adds the student to the system and course if not already registered. Returns none. 4. getGrade(student, course) — Returns the grade for a specific student and course. Throws StudentNotFoundException if the student is not in the system, or CourseNotFoundException if the student is not enrolled in that course. Returns the type for grade based on the Grades object creation. 5. getStudents() — Returns a Collection of all students in the system. The collection must contain objects of the type of Student. 6. getStudents(course) — Returns a Collection of all students enrolled in a given course. The collection must contain objects of the type of Student. 7. getCourses() — Returns a Collection of all courses currently taken by any student in the system. The collection must contain objects of the type of Course. 8. getCourses(student) — Returns a Collection of all courses a given student is enrolled in. Throws StudentNotFoundException if the student does not exist. The collection must contain objects of the type of Course. 9. transcript(student) — Returns a formatted string listing all courses and grades for a given student. 10. toString() — Returns a formatted string containing the transcripts of all students in the system. Exceptions 1. StudentNotFoundException — Exception for when a student does not exist. toString method returns \"StudentNotFoundException: Student \" + student + \" not found in our university\". 2. CourseNotFoundException — Exception for when a course does not exist for a given student. toString method returns \"CourseNotFoundException: Course \" + course + \" not found for Student \" + student NOTE: grades can be null — a student can be enrolled in a course before a grade has been assigned. In this case the getGrade and transcript methods may return/use the null values with no error. IMPORTANT NOTE: If you change any method that is already correctly implemented, your score will be significantly reduced.",
+      "lang": "en"
+    },
+    {
+      "id": "quiz-3-a",
+      "type": "open",
+      "group": "quiz",
+      "exam": "quiz",
+      "topics": [
+        "kumeler"
+      ],
+      "label": "Kısa sınav 3 · Tarihler · a",
+      "number": "a",
+      "paper": "exams/archive/quiz-3.pdf#page=2",
+      "ref": "Kısa sınav 3 · Tarihler · a · s. 2",
+      "stem": "Sayfa 1’deki ay ve gün çiftleri için isDuplicate metodunu yaz. Kayıt varsa true döndür. Yoksa ekle ve false döndür.",
+      "lang": "tr",
+      "solution": "Ay ve günü tek anahtarda birleştirerek return !dates.add(key); kullan."
+    },
+    {
+      "id": "quiz-3-b",
+      "type": "open",
+      "group": "quiz",
+      "exam": "quiz",
+      "topics": [
+        "kumeler"
+      ],
+      "label": "Kısa sınav 3 · Tarihler · b",
+      "number": "b",
+      "paper": "exams/archive/quiz-3.pdf#page=2",
+      "ref": "Kısa sınav 3 · Tarihler · b · s. 2",
+      "stem": "Sayfa 1’deki ay ve gün çiftleri için countMostSoFar metodunu yaz. Tarihi ekleyip o ana kadar kaç kez eklendiğini döndür.",
+      "lang": "tr",
+      "solution": "Map içinde tarih sayacını bir artır ve yeni değeri döndür."
+    },
+    {
+      "id": "quiz-final-derleme-quiz-3",
+      "type": "open",
+      "group": "quiz",
+      "exam": "quiz",
+      "topics": [
+        "kalitim",
+        "soyutlama"
+      ],
+      "label": "Kısa sınav ve final derlemesi · quiz-3",
+      "number": "quiz-3",
+      "paper": "exams/archive/quiz-final-derleme.pdf#page=2",
+      "ref": "Kısa sınav ve final derlemesi · quiz-3 · s. 2",
+      "stem": "Şekildeki referans değişkenleri için geçerli instanceof ifadelerini ve arrA[0] ile arrC[0] atamalarında derleme veya çalışma zamanı hatası vermeyen seçenekleri seç.",
+      "lang": "tr"
+    },
+    {
+      "id": "quiz-final-derleme-final-a",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "Kısa sınav ve final derlemesi · final-a",
+      "number": "final-a",
+      "paper": "exams/archive/quiz-final-derleme.pdf#page=4",
+      "ref": "Kısa sınav ve final derlemesi · final-a · s. 4",
+      "stem": "Gösterilen sınıfların hangileri oluşturulduktan sonra içeriği değiştirilemeyen sınıflardır? Gerekçelendir.",
+      "lang": "tr"
+    },
+    {
+      "id": "quiz-final-derleme-final-b",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "topics": [
+        "kumeler"
+      ],
+      "label": "Kısa sınav ve final derlemesi · final-b",
+      "number": "final-b",
+      "paper": "exams/archive/quiz-final-derleme.pdf#page=5",
+      "ref": "Kısa sınav ve final derlemesi · final-b · s. 5",
+      "stem": "Bir kümeyi diziyle temsil eden addItem(int[], int) metodunu yaz. Değer zaten varsa verilen diziyi, yoksa değeri eklediğin yeni diziyi döndür.",
+      "lang": "tr"
+    },
+    {
+      "id": "2026-vize-2",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "soyutlama"
+      ],
+      "label": "2026 Vize · 2",
+      "number": "2",
+      "paper": "exams/archive/2026-vize.pdf#page=1",
+      "ref": "2026 Vize · 2 · s. 1",
+      "stem": "Soyut metotlarla ilgili ifadelerden hangisi yanlıştır? Kod ve seçenekler için ilgili sınav sayfasına bak.",
+      "lang": "tr"
+    },
+    {
+      "id": "2026-vize-3",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "kalitim"
+      ],
+      "label": "2026 Vize · 3",
+      "number": "3",
+      "paper": "exams/archive/2026-vize.pdf#page=1",
+      "ref": "2026 Vize · 3 · s. 1",
+      "stem": "Java anahtar sözcüklerini en yaygın kullanımlarıyla eşleştir. Kod ve seçenekler için ilgili sınav sayfasına bak.",
+      "lang": "tr"
+    },
+    {
+      "id": "2026-vize-4",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2026 Vize · 4",
+      "number": "4",
+      "paper": "exams/archive/2026-vize.pdf#page=2",
+      "ref": "2026 Vize · 4 · s. 2",
+      "stem": "Sınıf ve nesne arasındaki ilişkiyi doğru tanımlayan ifadeyi seç. Kod ve seçenekler için ilgili sınav sayfasına bak.",
+      "lang": "tr"
+    },
+    {
+      "id": "2026-vize-5",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "kalitim"
+      ],
+      "label": "2026 Vize · 5",
+      "number": "5",
+      "paper": "exams/archive/2026-vize.pdf#page=2",
+      "ref": "2026 Vize · 5 · s. 2",
+      "stem": "Aynı sınıftaki iki metodun aynı adı taşıyıp taşıyamayacağına ilişkin doğru ifadeleri seç. Kod ve seçenekler için ilgili sınav sayfasına bak.",
+      "lang": "tr"
+    },
+    {
+      "id": "2026-vize-6",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2026 Vize · 6",
+      "number": "6",
+      "paper": "exams/archive/2026-vize.pdf#page=2",
+      "ref": "2026 Vize · 6 · s. 2",
+      "stem": "Parametresiz kurucu ve kurucuyu açıkça tanımlama zorunluluğuyla ilgili doğru ifadeleri seç. Kod ve seçenekler için ilgili sınav sayfasına bak.",
+      "lang": "tr"
+    },
+    {
+      "id": "2026-vize-7",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "soyutlama"
+      ],
+      "label": "2026 Vize · 7",
+      "number": "7",
+      "paper": "exams/archive/2026-vize.pdf#page=2",
+      "ref": "2026 Vize · 7 · s. 2",
+      "stem": "Soyut ve somut sınıfların içerebileceği metotlarla ilgili tüm doğru ifadeleri seç. Kod ve seçenekler için ilgili sınav sayfasına bak.",
+      "lang": "tr"
+    },
+    {
+      "id": "2026-vize-8",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2026 Vize · 8",
+      "number": "8",
+      "paper": "exams/archive/2026-vize.pdf#page=3",
+      "ref": "2026 Vize · 8 · s. 3",
+      "stem": "Bir sınıfta private olarak tanımlanan bir değişkenin değeri nasıl değiştirilebilir? Kod ve seçenekler için ilgili sınav sayfasına bak.",
+      "lang": "tr"
+    },
+    {
+      "id": "2026-vize-9",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "2026 Vize · 9",
+      "number": "9",
+      "paper": "exams/archive/2026-vize.pdf#page=3",
+      "ref": "2026 Vize · 9 · s. 3",
+      "stem": "Bir örnek metodu çağırmak için nesne gerekirken statik metot nesne oluşturmadan çağrılabilir. Doğru mu? Kod ve seçenekler için ilgili sınav sayfasına bak.",
+      "lang": "tr"
+    },
+    {
+      "id": "2026-vize-10",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "istisnalar"
+      ],
+      "label": "2026 Vize · 10",
+      "number": "10",
+      "paper": "exams/archive/2026-vize.pdf#page=3",
+      "ref": "2026 Vize · 10 · s. 3",
+      "stem": "İstisna fırlatıldığı metot içinde yakalanmak zorundadır. Doğru mu? Kod ve seçenekler için ilgili sınav sayfasına bak.",
+      "lang": "tr"
+    },
+    {
+      "id": "2026-vize-11",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "kalitim",
+        "soyutlama"
+      ],
+      "label": "2026 Vize · 11",
+      "number": "11",
+      "paper": "exams/archive/2026-vize.pdf#page=4",
+      "ref": "2026 Vize · 11 · s. 4",
+      "stem": "UML sınıf diyagramına göre doğru sonuç veren tüm ifadeleri seç. Kod ve seçenekler için ilgili sınav sayfasına bak.",
+      "lang": "tr"
+    },
+    {
+      "id": "2026-vize-12",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "istisnalar"
+      ],
+      "label": "2026 Vize · 12",
+      "number": "12",
+      "paper": "exams/archive/2026-vize.pdf#page=5",
+      "ref": "2026 Vize · 12 · s. 5",
+      "stem": "main ve displayValue metotlarının bulunduğu kodun çıktısını yaz. Kod ve seçenekler için ilgili sınav sayfasına bak.",
+      "lang": "tr",
+      "solution": "Sırayla 3, finally, Error: index invalid, finally ve Error: In main method. yazılır. İkinci çağrı hatayı yeniden fırlatır ve üçüncü çağrıya geçilmez."
+    },
+    {
+      "id": "2026-vize-13-17",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "kalitim",
+        "soyutlama"
+      ],
+      "label": "2026 Vize · 13-17",
+      "number": "13-17",
+      "paper": "exams/archive/2026-vize.pdf#page=6",
+      "ref": "2026 Vize · 13-17 · s. 6",
+      "stem": "Vize kodunda hatanın satır numarasını, türünü ve nedenini belirt. Düzeltilmiş satırı yaz. Başka bir satırda ikinci bir çözüm öner veya tek çözüm varsa None yaz. Sorular sonraki sayfada devam ediyor.",
+      "lang": "tr"
+    },
+    {
+      "id": "2026-vize-18-22",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "kalitim",
+        "soyutlama"
+      ],
+      "label": "2026 Vize · 18-22",
+      "number": "18-22",
+      "paper": "exams/archive/2026-vize.pdf#page=7",
+      "ref": "2026 Vize · 18-22 · s. 7",
+      "stem": "Midterm kodunda hatanın satır numarasını, türünü ve nedenini belirt. Düzeltilmiş satırı yaz. Başka bir satırda ikinci bir çözüm öner veya tek çözüm varsa None yaz. Sorular sonraki sayfada devam ediyor.",
+      "lang": "tr"
+    },
+    {
+      "id": "2026-vize-vpl-vpl",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "topics": [
+        "kalitim",
+        "soyutlama",
+        "istisnalar"
+      ],
+      "label": "2026 Vize · AirportManager · vpl",
+      "number": "vpl",
+      "paper": "exams/archive/2026-vize-vpl.pdf#page=1",
+      "ref": "2026 Vize · AirportManager · vpl · s. 1",
+      "stem": "AirportManager.java için soyut Flight sınıfını ve iç hat ile dış hat alt türlerini gerçekleştir. assignGate ilk boş kapıyı seçsin. Doluysa en yakın kalkışın indisini içeren uygun istisnayı fırlatsın. updateTime geçen süreyi düşürüp kalkmış uçuşların kapılarını boşaltsın. Sıfır kapasite ve gecikme koşulları için s. 2’ye bak.",
+      "lang": "tr"
+    },
+    {
+      "id": "quiz-final-derleme-quiz-2a",
+      "type": "open",
+      "group": "quiz",
+      "exam": "quiz",
+      "topics": [
+        "nesneler"
+      ],
+      "label": "Kısa sınav ve final derlemesi · quiz-2a",
+      "number": "quiz-2a",
+      "paper": "exams/archive/quiz-final-derleme.pdf#page=1",
+      "ref": "Kısa sınav ve final derlemesi · quiz-2a · s. 1",
+      "stem": "Sayfa 1’deki iki String örneğini karşılaştır. s1, s2 ve s3 değişkenlerinin hangi nesneleri gösterdiğini açıklayan seçeneği bul.",
+      "lang": "tr"
+    },
+    {
+      "id": "quiz-final-derleme-quiz-2b",
+      "type": "open",
+      "group": "quiz",
+      "exam": "quiz",
+      "topics": [
+        "istisnalar"
+      ],
+      "label": "Kısa sınav ve final derlemesi · quiz-2b",
+      "number": "quiz-2b",
+      "paper": "exams/archive/quiz-final-derleme.pdf#page=1",
+      "ref": "Kısa sınav ve final derlemesi · quiz-2b · s. 1",
+      "stem": "Yeni bir istisna oluşturan anahtar sözcüğü kullanmadan istisna üretecek bir satır yaz.",
+      "lang": "tr",
+      "solution": "Integer.parseInt(\"x\"); satırı NumberFormatException üretir."
+    },
+    {
+      "id": "alistirma-1",
+      "type": "mcq",
+      "topics": [
+        "nesneler"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "stem": "StackOfIntegers içinde size 3, kapasite 8. push(9) değeri hangi indise yazar?",
+      "options": [
+        "2",
+        "3",
+        "8"
+      ],
+      "answer": 1,
+      "why": "size++ artıştan önceki indisi kullanır.",
+      "ref": "Alıştırma · CSE 102T slaytları",
+      "lang": "tr"
+    },
+    {
+      "id": "alistirma-2",
+      "type": "mcq",
+      "topics": [
+        "nesneler"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "stem": "Yalnızca Course(String name) kurucusu varsa hangi ifade derlenir?",
+      "options": [
+        "new Course(\"Java\")",
+        "new Course()",
+        "Course(\"Java\")"
+      ],
+      "answer": 0,
+      "why": "Verilen kurucu bir String bekler.",
+      "ref": "Alıştırma · CSE 102T slaytları",
+      "lang": "tr"
+    },
+    {
+      "id": "alistirma-3",
+      "type": "mcq",
+      "topics": [
+        "kalitim"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "stem": "A sınıfı yalnızca A(int n) sunuyor. B extends A için hangi B kurucusu geçerli?",
+      "options": [
+        "B() {}",
+        "B() { super(); }",
+        "B() { super(1); }"
+      ],
+      "answer": 2,
+      "why": "Üst sınıfta parametresiz kurucu yoktur.",
+      "ref": "Alıştırma · CSE 102T slaytları",
+      "lang": "tr"
+    },
+    {
+      "id": "alistirma-4",
+      "type": "mcq",
+      "topics": [
+        "istisnalar"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "stem": "try içinde parseInt başarılı, catch C ve finally F yazıyor. Başka çıktı yoksa ne basılır?",
+      "options": [
+        "CF",
+        "F",
+        "C"
+      ],
+      "answer": 1,
+      "why": "Hata oluşmadığından catch atlanır.",
+      "ref": "Alıştırma · CSE 102T slaytları",
+      "lang": "tr"
+    },
+    {
+      "id": "alistirma-5",
+      "type": "mcq",
+      "topics": [
+        "istisnalar"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "stem": "JUnit ile pozitif AKTS koşulunda hangi ikili geçersiz ve geçerli sınır değerlerini sırasıyla dener?",
+      "options": [
+        "0 ve 1",
+        "1 ve 2",
+        "−2 ve −1"
+      ],
+      "answer": 0,
+      "why": "Sıfır geçersiz, bir en küçük geçerli tamsayıdır.",
+      "ref": "Alıştırma · CSE 102T slaytları",
+      "lang": "tr"
+    },
+    {
+      "id": "alistirma-6",
+      "type": "mcq",
+      "topics": [
+        "soyutlama"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "stem": "Chicken hem Animal alt türü hem Edible uygulaması. Hangisi geçerli bir atamadır?",
+      "options": [
+        "Chicken c = new Animal(); (Animal soyut)",
+        "Edible e = new Edible();",
+        "Edible e = new Chicken();"
+      ],
+      "answer": 2,
+      "why": "Somut uygulama arayüz türündeki referansa atanabilir.",
+      "ref": "Alıştırma · CSE 102T slaytları",
+      "lang": "tr"
+    },
+    {
+      "id": "alistirma-7",
+      "type": "mcq",
+      "topics": [
+        "ozyineleme"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "stem": "f(0) = 1 ve pozitif n için f(n) = 2 * f(n-1). f(3) kaçtır?",
+      "options": [
+        "6",
+        "8",
+        "4"
+      ],
+      "answer": 1,
+      "why": "Dönüşlerde 1, 2, 4 ve 8 elde edilir.",
+      "ref": "Alıştırma · CSE 102T slaytları",
+      "lang": "tr"
+    },
+    {
+      "id": "alistirma-8",
+      "type": "mcq",
+      "topics": [
+        "jenerikler"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "stem": "GenericStack<Integer> üzerinde push(7), push(8), peek(), pop() sonrası tepede ne kalır?",
+      "options": [
+        "7",
+        "8",
+        "Hiçbir şey"
+      ],
+      "answer": 0,
+      "why": "peek silmez, pop yalnızca 8 değerini çıkarır.",
+      "ref": "Alıştırma · CSE 102T slaytları",
+      "lang": "tr"
+    },
+    {
+      "id": "alistirma-9",
+      "type": "mcq",
+      "topics": [
+        "koleksiyonlar"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "stem": "ArrayDeque kuyruğunda offer(4), offer(2), peek(), poll() sonrası başta ne var?",
+      "options": [
+        "4",
+        "null",
+        "2"
+      ],
+      "answer": 2,
+      "why": "peek kuyruğu değiştirmez. poll ilk değeri çıkarır.",
+      "ref": "Alıştırma · CSE 102T slaytları",
+      "lang": "tr"
+    },
+    {
+      "id": "alistirma-10",
+      "type": "mcq",
+      "topics": [
+        "koleksiyonlar"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "stem": "Doğal sıralı PriorityQueue<Integer> içine 9, 4, 6 giriyor. İkinci poll sonucu nedir?",
+      "options": [
+        "4",
+        "6",
+        "9"
+      ],
+      "answer": 1,
+      "why": "Önce 4 sonra 6 çıkar.",
+      "ref": "Alıştırma · CSE 102T slaytları",
+      "lang": "tr"
+    },
+    {
+      "id": "alistirma-11",
+      "type": "mcq",
+      "topics": [
+        "kumeler"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "stem": "Boş bir Map üzerinde put(\"A\", 2), put(\"A\", 5) sonrası size kaçtır?",
+      "options": [
+        "1",
+        "2",
+        "5"
+      ],
+      "answer": 0,
+      "why": "İkinci işlem aynı anahtarın değerini günceller.",
+      "ref": "Alıştırma · CSE 102T slaytları",
+      "lang": "tr"
+    },
+    {
+      "id": "alistirma-12",
+      "type": "mcq",
+      "topics": [
+        "kumeler"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "stem": "Tekrarsız değerleri ilk ekleme sırasıyla gezmek için hangi yapı uygundur?",
+      "options": [
+        "HashSet",
+        "TreeSet",
+        "LinkedHashSet"
+      ],
+      "answer": 2,
+      "why": "LinkedHashSet ekleme sırasını korur.",
+      "ref": "Alıştırma · CSE 102T slaytları",
+      "lang": "tr"
+    },
+    {
+      "id": "alistirma-13",
+      "type": "mcq",
+      "topics": [
+        "siralama"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "stem": "Ters sıralı 5 farklı elemanda eklemeli sıralama kaç kez sağa kaydırır?",
+      "options": [
+        "5",
+        "10",
+        "25"
+      ],
+      "answer": 1,
+      "why": "1 + 2 + 3 + 4 = 10.",
+      "ref": "Alıştırma · CSE 102T slaytları",
+      "lang": "tr"
+    },
+    {
+      "id": "alistirma-14",
+      "type": "mcq",
+      "topics": [
+        "siralama"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "stem": "Her turda pozitif tamsayı n ikiye bölünüp aşağı yuvarlanıyor. 16’dan 1’e kaç tur gerekir?",
+      "options": [
+        "4",
+        "8",
+        "16"
+      ],
+      "answer": 0,
+      "why": "Ara değerler 8, 4, 2 ve 1 olur.",
+      "ref": "Alıştırma · CSE 102T slaytları",
+      "lang": "tr"
+    }
+  ]
+}

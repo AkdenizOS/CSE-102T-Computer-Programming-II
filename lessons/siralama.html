@@ -1,0 +1,62 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span> <a href="https://github.com/AkdenizOS/CSE-102T-Computer-Programming-II/blob/main/resources/slides/chapter-22.pdf">Bölüm 22 · PDF</a> · <a href="https://github.com/AkdenizOS/CSE-102T-Computer-Programming-II/blob/main/resources/slides/chapter-23.pdf">Bölüm 23 · PDF</a>
+  <h1>Algoritma maliyeti ve sıralama</h1>
+  <p class="lead">Karışık bir dizinin başını sıralı tutarak ilerle. İş yükünü eleman sayısı kadar başlangıç sırası da belirler.</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="siralama-1" data-min="3">
+    <h2>Sıralı öneki büyüt</h2>
+    <pre><code>int key = a[i]; int j = i - 1;</code></pre>
+    <div class="box box--intuition">Eklemeli sıralamada (insertion sort) ilk eleman zaten sıralıdır. [4, 2, 3] dizisinde önce 2’yi sakla. 4’ü sağa kaydırıp 2’yi başa koy.</div>
+    <div class="box box--example">Her turun sonunda ilk $i+1$ eleman sıralıdır. Son turda 3 yalnızca 4’ü geçer.</div>
+    <div class="quiz" id="siralama-q1">
+      <p class="quiz__q">[3, 2, 1] dizisinde eklemeli sıralama kaç sağa kaydırma yapar?</p>
+      <button class="quiz__opt">2<span class="why">Önce 3, sonra 3 ve 2 kayar.</span></button>
+      <button class="quiz__opt" data-correct>3<span class="why">Önce 3, sonra 3 ve 2 kayar.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="siralama-2" data-min="3">
+    <h2>Kaydırmayı izle</h2>
+    <pre><code>while (j &gt;= 0 &amp;&amp; a[j] &gt; key) { a[j + 1] = a[j]; j--; } a[j + 1] = key;</code></pre>
+    <div class="box box--rule">Sınırı önce denetle. j negatif olduğunda kısa devre (short-circuit) diziye erişimi engeller. Sadece büyükleri kaydırmak eşitlerin sırasını korur.</div>
+    <div class="box box--example">Anahtarı saklamadan ilk kaydırmayı yaparsan üzerine yazdığın değeri kaybedersin.</div>
+    <div id="siralama-iz" style="color:var(--accent)"></div>
+  </section>
+  <section class="lsec" id="siralama-3" data-min="3">
+    <h2>Girdi büyüyünce</h2>
+    <pre><code>[4, 3, 2, 1]</code></pre>
+    <div class="box box--rule">Ters sırada kaydırma sayısı $1+2+3=6$ olur. Genelde $n(n-1)/2$ kaydırma gerekir. Sıralı girdide her tur tek karşılaştırmayla biter.</div>
+    <div class="box box--trap">En kötü süre $O(n^2)$, en iyi süre $O(n)$ olur. Birleştirmeli sıralama (merge sort) her düzeyde doğrusal iş yaparak $O(n \log n)$ süre sağlar.</div>
+    <div class="quiz" id="siralama-q2">
+      <p class="quiz__q">Eklemeli sıralamada eşit anahtarları kaydırmamak hangi özelliği korur?</p>
+      <button class="quiz__opt" data-correct>Kararlılık<span class="why">Eşit anahtarlı kayıtların birbirine göre sırası korunur.</span></button>
+      <button class="quiz__opt">Benzersizlik<span class="why">Eşit anahtarlı kayıtların birbirine göre sırası korunur.</span></button>
+    </div>
+    <div data-exam-ref="2018-final-3"></div>
+  </section>
+</article>
+<script>
+(() => {
+  const frames = [];
+  const a = [4, 2, 3, 1];
+  frames.push({values: [...a], caption: "İlk eleman sıralı."});
+  for (let i = 1; i < a.length; i++) {
+    const key = a[i];
+    let j = i - 1;
+    while (j >= 0 && a[j] > key) {
+      a[j + 1] = a[j];
+      frames.push({values: a.map((v, k) => k === j ? "·" : v), caption: a[j] + " sağa kaydı. Bekleyen değer " + key});
+      j--;
+    }
+    a[j + 1] = key;
+    frames.push({values: [...a], caption: key + " yerleşti. Sıralı bölümün uzunluğu " + (i + 1)});
+  }
+  Lab.stepper(document.getElementById("siralama-iz"), {
+    frames,
+    title: "Kaydır ve yerleştir",
+    render(frame, index, stage) {
+      stage.innerHTML = frame.values.length ? Lab.arrayView(frame.values) : "Kuyruk boş";
+    }
+  });
+})();
+</script>

@@ -1,0 +1,36 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> <a href="https://github.com/AkdenizOS/CSE-102T-Computer-Programming-II/blob/main/resources/slides/chapter-19.pdf">Bölüm 19 · PDF</a>
+  <h1>Jenerik türler ve sınırlar</h1>
+  <p class="lead">GenericStack örneğinde yığından çıkan değeri neden tür dönüşümü yapmadan kullanabiliyoruz?</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="jenerikler-1" data-min="3">
+    <h2>Türü bağla</h2>
+    <pre><code>GenericStack&lt;String&gt; s = new GenericStack&lt;&gt;(); s.push("AA");</code></pre>
+    <div class="box box--intuition">Tür parametresi (type parameter) E, bu kullanımda String olur. push(E) ile E pop() aynı tür üzerinde anlaşır.</div>
+    <div class="box box--example">Yığına 42 eklemek derleme hatasıdır. Sayılar için GenericStack&lt;Integer&gt; kur.</div>
+    <div class="quiz" id="jenerikler-q1">
+      <p class="quiz__q">GenericStack&lt;String&gt; için pop hangi türü döndürür?</p>
+      <button class="quiz__opt" data-correct>String<span class="why">E yerine String bağlanmıştır.</span></button>
+      <button class="quiz__opt">Integer<span class="why">E yerine String bağlanmıştır.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="jenerikler-2" data-min="3">
+    <h2>Son elemanı izle</h2>
+    <pre><code>E value = list.get(getSize() - 1); list.remove(getSize() - 1); return value;</code></pre>
+    <div class="box box--rule">GenericStack.java içindeki pop işlemi son değeri önce saklar, sonra listeden siler. peek yalnızca okur.</div>
+    <div class="box box--example">Boyut $n$ ise son indis $n-1$ olur. Boş yığında bu hesap −1 verir, çağırmadan önce isEmpty ile kontrol et.</div>
+  </section>
+  <section class="lsec" id="jenerikler-3" data-min="3">
+    <h2>Okumayı sınırla</h2>
+    <pre><code>Number first(List&lt;? extends Number&gt; xs) { return xs.get(0); }</code></pre>
+    <div class="box box--rule">Üst sınırlı joker (bounded wildcard) hem Integer hem Double listelerini okumaya izin verir. Örnek en az bir eleman bekler.</div>
+    <div class="box box--trap">Listenin gerçek türü Double olabilir. Bu yüzden xs.add(1) güvenli değildir ve derlenmez.</div>
+    <div class="quiz" id="jenerikler-q2">
+      <p class="quiz__q">List&lt;? extends Number&gt; içinden Number okunabilir mi?</p>
+      <button class="quiz__opt">Hayır<span class="why">Eleman türü Number veya onun bir alt türüdür.</span></button>
+      <button class="quiz__opt" data-correct>Evet<span class="why">Eleman türü Number veya onun bir alt türüdür.</span></button>
+    </div>
+    <div data-exam-ref="2025-butunleme-1"></div>
+  </section>
+</article>

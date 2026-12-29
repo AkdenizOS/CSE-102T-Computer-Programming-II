@@ -1,0 +1,58 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span> <a href="https://github.com/AkdenizOS/CSE-102T-Computer-Programming-II/blob/main/resources/slides/chapter-20.pdf">Bölüm 20 · PDF</a>
+  <h1>Liste, kuyruk ve öncelik</h1>
+  <p class="lead">Havalimanı ödevinde kalkış sırasını modelle. Önce gelenle en yüksek önceliğe sahip olan her zaman aynı uçuş mu?</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="koleksiyonlar-1" data-min="3">
+    <h2>İndis ile sıra</h2>
+    <pre><code>List&lt;String&gt; ids = new ArrayList&lt;&gt;(); ids.add("TK2"); ids.add("TK1");</code></pre>
+    <div class="box box--intuition">Liste (list) ekleme konumunu korur ve tekrara izin verir. get(0) ilk uçuşu silmeden gösterir.</div>
+    <div class="box box--example">ArrayList başından eleman silince kalan $n-1$ referans sola kayar.</div>
+    <div class="quiz" id="koleksiyonlar-q1">
+      <p class="quiz__q">FIFO kuyruğuna sırayla A ve B ekleniyor. İlk poll ne döndürür?</p>
+      <button class="quiz__opt">B<span class="why">A daha uzun süredir bekliyor.</span></button>
+      <button class="quiz__opt" data-correct>A<span class="why">A daha uzun süredir bekliyor.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="koleksiyonlar-2" data-min="3">
+    <h2>FIFO kuyruğunu işlet</h2>
+    <pre><code>Queue&lt;String&gt; q = new ArrayDeque&lt;&gt;(); q.offer("TK2"); q.offer("TK1");</code></pre>
+    <div class="box box--rule">İlk giren ilk çıkar (FIFO) düzeninde offer sona ekler. peek baştakini gösterir. poll aynı elemanı çıkarır.</div>
+    <div class="box box--example">İki poll çağrısı TK2 ve TK1 döndürür. Üçüncü çağrının sonucu null olur.</div>
+    <div id="koleksiyonlar-iz" style="color:var(--accent)"></div>
+  </section>
+  <section class="lsec" id="koleksiyonlar-3" data-min="3">
+    <h2>Önceliği karşılaştır</h2>
+    <pre><code>Queue&lt;Integer&gt; q = new PriorityQueue&lt;&gt;(); q.offer(8); q.offer(3);</code></pre>
+    <div class="box box--rule">Öncelik kuyruğu (priority queue) doğal sayı sırasıyla küçük değeri seçer. Kuralı değiştirmek için Comparator ver.</div>
+    <div class="box box--trap">poll 3 döndürür. Kuyruğu for-each ile gezmek elemanları öncelik sırasıyla vermeyi garanti etmez.</div>
+    <div class="quiz" id="koleksiyonlar-q2">
+      <p class="quiz__q">Boş ArrayDeque üzerinde poll ne döndürür?</p>
+      <button class="quiz__opt" data-correct>null<span class="why">poll boşluğu null ile bildirir.</span></button>
+      <button class="quiz__opt">0<span class="why">poll boşluğu null ile bildirir.</span></button>
+    </div>
+    <div data-exam-ref="2018-final-2b"></div>
+  </section>
+</article>
+<script>
+(() => {
+  const frames = [];
+  const a = [];
+  for (const flight of ["TK2", "TK1", "TK8"]) {
+    a.push(flight);
+    frames.push({values: [...a], caption: flight + " sıraya girdi."});
+  }
+  while (a.length) {
+    const first = a.shift();
+    frames.push({values: [...a], caption: first + " kalktı. Kalan uçuş sayısı " + a.length});
+  }
+  Lab.stepper(document.getElementById("koleksiyonlar-iz"), {
+    frames,
+    title: "Kalkış sırası",
+    render(frame, index, stage) {
+      stage.innerHTML = frame.values.length ? Lab.arrayView(frame.values) : "Kuyruk boş";
+    }
+  });
+})();
+</script>

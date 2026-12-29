@@ -1,0 +1,36 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> <a href="https://github.com/AkdenizOS/CSE-102T-Computer-Programming-II/blob/main/resources/slides/chapter-11.pdf">Bölüm 11 · PDF</a>
+  <h1>Kalıtım ve dinamik bağlama</h1>
+  <p class="lead">DynamicBindingDemo içindeki dört çağrıyı çalıştırmadan önce hangi toString metodunun seçileceğini bul.</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="kalitim-1" data-min="3">
+    <h2>Türleri ayır</h2>
+    <pre><code>Object o = new GraduateStudent();</code></pre>
+    <div class="box box--intuition">Kalıtım (inheritance) zincirini GraduateStudent → Student → Person → Object diye yaz. Derleyici o üzerinden çağrılabilen üyeleri Object türünde arar.</div>
+    <div class="box box--example">Tek bir nesneye $4$ farklı türden referansla erişilebilir.</div>
+    <div class="quiz" id="kalitim-q1">
+      <p class="quiz__q">Student, Person sınıfını genişletip toString metodunu eziyor. Person p = new Student() için p.toString() nereden gelir?</p>
+      <button class="quiz__opt" data-correct>Student<span class="why">Geçersiz kılınan örnek metodunu gerçek nesne türü belirler.</span></button>
+      <button class="quiz__opt">Person<span class="why">Geçersiz kılınan örnek metodunu gerçek nesne türü belirler.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="kalitim-2" data-min="3">
+    <h2>Metodu bul</h2>
+    <pre><code>System.out.println(o.toString());</code></pre>
+    <div class="box box--rule">Dinamik bağlama (dynamic binding) sırasında arama gerçek sınıftan başlar. GraduateStudent metodu tanımlamaz. Student kendi sürümünü verdiği için arama orada biter.</div>
+    <div class="box box--example">İlk üç çağrı Student, Student, Person yazdırır. Son çağrı Object sınıfının varsayılan gösterimini kullanır.</div>
+  </section>
+  <section class="lsec" id="kalitim-3" data-min="3">
+    <h2>Dönüşümü sına</h2>
+    <pre><code>Object x = new Object(); if (x instanceof Student) { Student s = (Student) x; }</code></pre>
+    <div class="box box--rule">Alt türe dönüştürme (downcast) nesneyi değiştirmez. Burada koşul yanlış olduğu için blok atlanır.</div>
+    <div class="box box--trap">Koruma olmadan bu dönüşüm çalışma anında ClassCastException üretir.</div>
+    <div class="quiz" id="kalitim-q2">
+      <p class="quiz__q">Object x = new Object() için x instanceof Student doğru mu?</p>
+      <button class="quiz__opt">Evet<span class="why">Düz Object örneği Student sınıfına ait değildir.</span></button>
+      <button class="quiz__opt" data-correct>Hayır<span class="why">Düz Object örneği Student sınıfına ait değildir.</span></button>
+    </div>
+    <div data-exam-ref="2018-vize-4"></div>
+  </section>
+</article>

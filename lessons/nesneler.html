@@ -1,0 +1,36 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> <a href="https://github.com/AkdenizOS/CSE-102T-Computer-Programming-II/blob/main/resources/slides/chapter-09.pdf">Bölüm 09 · PDF</a> · <a href="https://github.com/AkdenizOS/CSE-102T-Computer-Programming-II/blob/main/resources/slides/chapter-10.pdf">Bölüm 10 · PDF</a>
+  <h1>Nesneler, referanslar ve UML</h1>
+  <p class="lead">İki değişken aynı ders kaydını gösterirse birinin yaptığı değişikliği diğeri görür mü?</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="nesneler-1" data-min="3">
+    <h2>Kimlik ve durum</h2>
+    <pre><code>Course a = new Course("Java"); Course b = a;</code></pre>
+    <div class="box box--intuition">İki isim çiz ve ikisinden aynı kutuya ok çek. Atama referansı (reference) kopyalar. Kutudaki öğrenci sayısı değiştiğinde iki ok da yeni değere ulaşır.</div>
+    <div class="box box--example">Bir kez new çalıştı. $2$ referansın gösterdiği tek bir Course nesnesi var.</div>
+    <div class="quiz" id="nesneler-q1">
+      <p class="quiz__q">Course b = a ataması yeni bir Course oluşturur mu?</p>
+      <button class="quiz__opt">Evet<span class="why">Atama yalnızca eldeki referans değerini taşır.</span></button>
+      <button class="quiz__opt" data-correct>Hayır<span class="why">Atama yalnızca eldeki referans değerini taşır.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="nesneler-2" data-min="3">
+    <h2>Kurucu ve kapsülleme</h2>
+    <pre><code>private int size; public int getSize() { return size; }</code></pre>
+    <div class="box box--rule">Kurucu (constructor) ilk durumu kurar. StackOfIntegers örneğindeki gibi sayacı dışarıya yalnızca okuma için aç. Ekleme ve çıkarma işlemlerinde sayacı sınıf yönetsin.</div>
+    <div class="box box--example">Kapasite 8 ve eleman sayısı 3 ise bir sonraki boş indis 3 olur. Dizinin uzunluğunu döndürmek yanlış sonuç verir.</div>
+  </section>
+  <section class="lsec" id="nesneler-3" data-min="3">
+    <h2>UML’den Java’ya</h2>
+    <pre><code>−size: int  →  private int size;</code></pre>
+    <div class="box box--rule">Sınıf diyagramında eksi özel, artı herkese açık üyeyi gösterir. +getSize(): int satırını yukarıdaki metoda dönüştür. Ardından boş yığında sonucu tahmin et.</div>
+    <div class="box box--trap">Parametreli bir kurucu yazarsan derleyici ayrıca parametresiz kurucu üretmez.</div>
+    <div class="quiz" id="nesneler-q2">
+      <p class="quiz__q">UML’de +getSize(): int hangi görünürlüğü bildirir?</p>
+      <button class="quiz__opt" data-correct>public<span class="why">Artı işareti dışarıdan erişime izin verir.</span></button>
+      <button class="quiz__opt">private<span class="why">Artı işareti dışarıdan erişime izin verir.</span></button>
+    </div>
+    <div data-exam-ref="2025-final-7"></div>
+  </section>
+</article>

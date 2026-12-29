@@ -1,0 +1,36 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> <a href="https://github.com/AkdenizOS/CSE-102T-Computer-Programming-II/blob/main/resources/slides/chapter-13.pdf">Bölüm 13 · PDF</a>
+  <h1>Soyut sınıflar ve arayüzler</h1>
+  <p class="lead">Bir hayvanın sesini ve yenilebilir bir varlığın nasıl tüketildiğini aynı hiyerarşiye sıkıştırmadan modelle.</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="soyutlama-1" data-min="3">
+    <h2>Ortak davranışı belirle</h2>
+    <pre><code>abstract class Animal { abstract String sound(); }</code></pre>
+    <div class="box box--intuition">Soyut sınıf (abstract class) ortak durum ve gövdeli metotlar taşıyabilir. Her hayvanın sesi farklıysa gövdeyi alt sınıfa bırak.</div>
+    <div class="box box--example">Animal türünde bir dizi oluşturmak mümkündür. Uzunluğu $3$ olan dizinin başlangıçta üç hücresi de null olur.</div>
+    <div class="quiz" id="soyutlama-q1">
+      <p class="quiz__q">Soyut Animal sınıfı için new Animal[3] geçerli mi?</p>
+      <button class="quiz__opt" data-correct>Evet<span class="why">Dizi oluşturmak Animal örneği oluşturmaz.</span></button>
+      <button class="quiz__opt">Hayır<span class="why">Dizi oluşturmak Animal örneği oluşturmaz.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="soyutlama-2" data-min="3">
+    <h2>Bir yetenek ekle</h2>
+    <pre><code>interface Edible { String howToEat(); }</code></pre>
+    <div class="box box--rule">Arayüz (interface) tüketim davranışını tanımlar. Elma ile tavuk farklı sınıf zincirlerinde yer alsa da ikisi Edible olabilir.</div>
+    <div class="box box--example">Bir Edible değişkeninden howToEat çağrılabilir. sound için ayrıca bir Animal ilişkisi gerekir.</div>
+  </section>
+  <section class="lsec" id="soyutlama-3" data-min="3">
+    <h2>Sözleşmeyi tamamla</h2>
+    <pre><code>class Chicken extends Animal implements Edible { String sound() { return "cluck"; } public String howToEat() { return "cook"; } }</code></pre>
+    <div class="box box--rule">Önce Animal üzerinden gelen sound metodunu, ardından Edible üzerinden gelen howToEat metodunu işaretle. İki gövdeyi de verdiğinde Chicken somut olur.</div>
+    <div class="box box--trap">Arayüzdeki public metodu uygularken erişimi daraltırsan sınıf derlenmez.</div>
+    <div class="quiz" id="soyutlama-q2">
+      <p class="quiz__q">interface Edible { String howToEat(); } için uygulama metodu hangi erişimi kullanmalı?</p>
+      <button class="quiz__opt">private<span class="why">Arayüzdeki bu soyut metot örtük olarak public olur.</span></button>
+      <button class="quiz__opt" data-correct>public<span class="why">Arayüzdeki bu soyut metot örtük olarak public olur.</span></button>
+    </div>
+    <div data-exam-ref="2024-quiz-2-cozum-1"></div>
+  </section>
+</article>

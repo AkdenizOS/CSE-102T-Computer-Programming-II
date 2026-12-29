@@ -1,0 +1,36 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span> <a href="https://github.com/AkdenizOS/CSE-102T-Computer-Programming-II/blob/main/resources/slides/chapter-21.pdf">Bölüm 21 · PDF</a>
+  <h1>Kümeler, anahtarlar ve not kayıtları</h1>
+  <p class="lead">Quiz 3’teki tarih akışını iki soruyla oku. Bu tarihi gördük mü ve kaç kez gördük?</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="kumeler-1" data-min="3">
+    <h2>Tekrarlı tarihi yakala</h2>
+    <pre><code>Set&lt;String&gt; seen = new HashSet&lt;&gt;(); boolean duplicate = !seen.add("May-20");</code></pre>
+    <div class="box box--intuition">Küme (set) her anahtarı bir kez saklar. İlk add true döndürdüğü için duplicate false olur. Aynı günü ikinci kez eklemeyi dene.</div>
+    <div class="box box--example">Ayı anahtardan çıkarırsan 20 Mayıs ile 20 Haziran yanlışlıkla aynı gün sayılır.</div>
+    <div class="quiz" id="kumeler-q1">
+      <p class="quiz__q">Bir HashSet içine aynı String iki kez eklenirse ikinci add ne döndürür?</p>
+      <button class="quiz__opt" data-correct>false<span class="why">Küme ikinci çağrıda değişmez.</span></button>
+      <button class="quiz__opt">true<span class="why">Küme ikinci çağrıda değişmez.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="kumeler-2" data-min="3">
+    <h2>Sıklığı güncelle</h2>
+    <pre><code>counts.put(day, counts.getOrDefault(day, 0) + 1);</code></pre>
+    <div class="box box--rule">Eşleme (map) bir anahtara tek değer bağlar. İlk gelişte sıfırdan başla. Tekrarda saklanan sayıyı bir artır.</div>
+    <div class="box box--example">May-20, June-20, May-20 akışında $3$ kayıt ve $2$ ayrı anahtar vardır. May-20 sayacı 2 olur.</div>
+  </section>
+  <section class="lsec" id="kumeler-3" data-min="3">
+    <h2>Eksik notu ayır</h2>
+    <pre><code>Map&lt;S, Map&lt;C, G&gt;&gt; grades;</code></pre>
+    <div class="box box--rule">2026 OBS sorusunda önce öğrencinin, sonra dersin anahtarını containsKey ile ara. İkisi de varsa notu oku. Henüz not verilmemiş bir kaydın değeri null olabilir.</div>
+    <div class="box box--trap">HashMap.get tek başına eksik anahtarı null değerli kayıttan ayıramaz.</div>
+    <div class="quiz" id="kumeler-q2">
+      <p class="quiz__q">HashMap içinde bir anahtarın null değeri olabilir. Varlığı hangi çağrı sınar?</p>
+      <button class="quiz__opt">get(k) != null<span class="why">Anahtarın varlığı ile değerin dolu olması ayrı koşullardır.</span></button>
+      <button class="quiz__opt" data-correct>containsKey(k)<span class="why">Anahtarın varlığı ile değerin dolu olması ayrı koşullardır.</span></button>
+    </div>
+    <div data-exam-ref="2026-final-vpl-1"></div>
+  </section>
+</article>

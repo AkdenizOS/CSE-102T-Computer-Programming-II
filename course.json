@@ -1,0 +1,278 @@
+{
+ "version": 2,
+ "code": "CSE 102T",
+ "slug": "cse-102t",
+ "repo": "CSE-102T-Computer-Programming-II",
+ "title": "Computer Programming II",
+ "program": "cse",
+ "year": 1,
+ "lead": "Java ile bir üniversite kayıt sistemi tasarla, hataları test et ve veri yapılarını çalışma maliyetleriyle karşılaştır.",
+ "start": {
+  "title": "İlk dersten başla",
+  "page": "?konu=nesneler"
+ },
+ "parts": [
+  {
+   "id": "vize",
+   "title": "Vize",
+   "exam": "vize",
+   "items": [
+    {
+     "kind": "lesson",
+     "slug": "nesneler",
+     "title": "Nesneler, referanslar ve UML",
+     "file": "lessons/nesneler.html",
+     "min": 9,
+     "desc": "İki değişken aynı ders kaydını gösterirse birinin yaptığı değişikliği diğeri görür mü?"
+    },
+    {
+     "kind": "lesson",
+     "slug": "kalitim",
+     "title": "Kalıtım ve dinamik bağlama",
+     "file": "lessons/kalitim.html",
+     "min": 9,
+     "desc": "DynamicBindingDemo içindeki dört çağrıyı çalıştırmadan önce hangi toString metodunun seçileceğini bul."
+    },
+    {
+     "kind": "lesson",
+     "slug": "istisnalar",
+     "title": "İstisnalar, dosyalar ve test",
+     "file": "lessons/istisnalar.html",
+     "min": 9,
+     "desc": "Bir not dosyasında sayı beklerken metin gelirse hangi satır çalışır ve dosyayı kim kapatır?"
+    },
+    {
+     "kind": "lesson",
+     "slug": "soyutlama",
+     "title": "Soyut sınıflar ve arayüzler",
+     "file": "lessons/soyutlama.html",
+     "min": 9,
+     "desc": "Bir hayvanın sesini ve yenilebilir bir varlığın nasıl tüketildiğini aynı hiyerarşiye sıkıştırmadan modelle."
+    },
+    {
+     "kind": "lesson",
+     "slug": "ozyineleme",
+     "title": "Özyineleme ve çağrı yığını",
+     "file": "lessons/ozyineleme.html",
+     "min": 9,
+     "desc": "Vizedeki repeatChar görevinde her çağrının neyi beklediğini ve ne zaman döndüğünü izle."
+    },
+    {
+     "kind": "lesson",
+     "slug": "jenerikler",
+     "title": "Jenerik türler ve sınırlar",
+     "file": "lessons/jenerikler.html",
+     "min": 9,
+     "desc": "GenericStack örneğinde yığından çıkan değeri neden tür dönüşümü yapmadan kullanabiliyoruz?"
+    }
+   ]
+  },
+  {
+   "id": "vize-tekrar",
+   "title": "Vize tekrarı",
+   "exam": "vize",
+   "items": [
+    {
+     "kind": "questions",
+     "title": "Vize soruları",
+     "hash": "vize",
+     "count": 35
+    },
+    {
+     "kind": "file",
+     "title": "2024 Bahar tekrar sunumu",
+     "file": "resources/slides/midterm-review-2024.pptx"
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "title": "Final",
+   "exam": "final",
+   "items": [
+    {
+     "kind": "lesson",
+     "slug": "koleksiyonlar",
+     "title": "Liste, kuyruk ve öncelik",
+     "file": "lessons/koleksiyonlar.html",
+     "min": 9,
+     "desc": "Havalimanı ödevinde kalkış sırasını modelle. Önce gelenle en yüksek önceliğe sahip olan her zaman aynı uçuş mu?"
+    },
+    {
+     "kind": "lesson",
+     "slug": "kumeler",
+     "title": "Kümeler, anahtarlar ve not kayıtları",
+     "file": "lessons/kumeler.html",
+     "min": 9,
+     "desc": "Quiz 3’teki tarih akışını iki soruyla oku. Bu tarihi gördük mü ve kaç kez gördük?"
+    },
+    {
+     "kind": "lesson",
+     "slug": "siralama",
+     "title": "Algoritma maliyeti ve sıralama",
+     "file": "lessons/siralama.html",
+     "min": 9,
+     "desc": "Karışık bir dizinin başını sıralı tutarak ilerle. İş yükünü eleman sayısı kadar başlangıç sırası da belirler."
+    }
+   ]
+  },
+  {
+   "id": "final-tekrar",
+   "title": "Final tekrarı",
+   "exam": "final",
+   "items": [
+    {
+     "kind": "questions",
+     "title": "Final soruları",
+     "hash": "final",
+     "count": 30
+    },
+    {
+     "kind": "file",
+     "title": "2024 Bahar tekrar sunumu",
+     "file": "resources/slides/final-review-2024.pptx"
+    }
+   ]
+  },
+  {
+   "title": "Ders ve sınav bilgileri",
+   "items": [
+    {
+     "kind": "note",
+     "title": "Haftalık plan ve değerlendirme",
+     "file": "course-info.md"
+    },
+    {
+     "kind": "questions",
+     "title": "Konu alıştırmaları",
+     "hash": "alistirma",
+     "count": 14
+    }
+   ]
+  }
+ ],
+ "resources": [
+  {
+   "group": "Slaytlar",
+   "title": "Bölüm 09 · Nesneler, referanslar ve UML",
+   "file": "resources/slides/chapter-09.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "Bölüm 10 · Nesneler, referanslar ve UML",
+   "file": "resources/slides/chapter-10.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "Bölüm 11 · Kalıtım ve dinamik bağlama",
+   "file": "resources/slides/chapter-11.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "Bölüm 12 · İstisnalar, dosyalar ve test",
+   "file": "resources/slides/chapter-12.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "Bölüm 42-17 · İstisnalar, dosyalar ve test",
+   "file": "resources/slides/chapter-42-17.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "Bölüm 13 · Soyut sınıflar ve arayüzler",
+   "file": "resources/slides/chapter-13.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "Bölüm 22 · Algoritma verimliliği",
+   "file": "resources/slides/chapter-22.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "Bölüm 19 · Jenerik türler ve sınırlar",
+   "file": "resources/slides/chapter-19.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "Bölüm 20 · Liste, kuyruk ve öncelik",
+   "file": "resources/slides/chapter-20.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "Bölüm 21 · Kümeler, anahtarlar ve not kayıtları",
+   "file": "resources/slides/chapter-21.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "Bölüm 23 · Algoritma maliyeti ve sıralama",
+   "file": "resources/slides/chapter-23.pdf"
+  },
+  {
+   "group": "Ders bilgisi",
+   "title": "Akdeniz Üniversitesi ders formu",
+   "file": "resources/course-info.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "Final konuları",
+   "file": "resources/slides/final-toplu.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "Final sınavı biçimi",
+   "file": "resources/slides/final-review.pdf"
+  },
+  {
+   "group": "Java",
+   "title": "StackOfIntegers",
+   "file": "resources/code/chapter10/StackOfIntegers.java"
+  },
+  {
+   "group": "Java",
+   "title": "DynamicBindingDemo",
+   "file": "resources/code/chapter11/DynamicBindingDemo.java"
+  },
+  {
+   "group": "Java",
+   "title": "GenericStack",
+   "file": "resources/code/chapter19/GenericStack.java"
+  },
+  {
+   "group": "Java",
+   "title": "TestQueue",
+   "file": "resources/code/chapter20/TestQueue.java"
+  },
+  {
+   "group": "Java",
+   "title": "CountOccurrenceOfWords",
+   "file": "resources/code/chapter21/CountOccurrenceOfWords.java"
+  }
+ ],
+ "assignments": [
+  {
+   "title": "2024 Bahar · Ders ve notlar",
+   "file": "assignments/2023/Assignment01/CSE102_Assignment_01.pdf"
+  },
+  {
+   "title": "2024 Bahar · Üniversite modeli",
+   "file": "assignments/2023/Assignment02/CSE102_Assignment_02.pdf"
+  },
+  {
+   "title": "2024 Bahar · JUnit testleri",
+   "file": "assignments/2023/Assignment03/CSE102_Assignment_03.pdf"
+  },
+  {
+   "title": "2024 Bahar · Üniversite koleksiyonları",
+   "file": "assignments/2023/Assignment04/CSE102_Assignment_04.pdf"
+  },
+  {
+   "title": "2026 Bahar · Uçuşlar ve kapılar",
+   "file": "assignments/2026/Assignment01/Assignment01.pdf"
+  },
+  {
+   "title": "2026 Bahar · Havalimanı kuyrukları",
+   "file": "assignments/2026/Assignment02/Assignment02.pdf"
+  }
+ ],
+ "questions": "exams/questions.json"
+}

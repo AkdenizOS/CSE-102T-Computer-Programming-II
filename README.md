@@ -1,19 +1,16 @@
-#  Akdeniz University CSE-102T-Computer-Programming-II Sources
+# CSE 102T · Computer Programming II
 
-Hello, I am Yahya Efe Kuruçay.
+Akdeniz Üniversitesi Bilgisayar Mühendisliği, 1. sınıf, 2. yarıyıl. Java’da nesne tasarımından koleksiyonlara ve sıralama algoritmalarına uzanan dersler, sınavlar ve ödevler.
 
-I am a computer engineering student at Akdeniz University.
+[İnteraktif dersleri aç](https://akdenizos.org/lec/cse-102t/) · [Soru bankası](https://akdenizos.org/lec/cse-102t/?sorular) · [Karışık pratik](https://akdenizos.org/lec/cse-102t/?pratik=mixed)
 
-This repo contains the programming assignments I have completed in my Akdeniz University programming lectures.
+| İçerik | Nerede? |
+| --- | --- |
+| Ders bilgileri, haftalık plan ve değerlendirme | [course-info.md](course-info.md) |
+| Türkçe anlatımlar ve kısa kontroller | [lessons/](lessons/) |
+| Sınav kâğıtları, çözümler ve alıştırmalar | [exams/](exams/README.md) |
+| Ödev föyleri ve öğrenci çalışmaları | [assignments/](assignments/) |
+| Slaytlar ve Java örnekleri | [resources/slides/](resources/slides/) · [resources/code/](resources/code/) |
+| Okuyucu için ders tanımı ve arama dizini | [course.json](course.json) · [search.json](search.json) |
 
-The assignments are written in Java.
-
-For more information about the content of the assignments and the technologies I used, 
-please see the README files (generally there are pdf's in the folders) for the respective assignments.
-
-I share this repo to leave a digital footprint on the internet. I don't know why, I just like it.
-
-If you have any questions, please feel free to contact me at <a href="https://www.efekurucay.com/" style="color: #00b006;">my website</a>.
-
-Thank you.
-2024.
+Ödev arşivini [Yahya Efe Kuruçay](https://www.efekurucay.com/) kendi Java çalışmalarını paylaşmak için oluşturdu. Öğrenci çözümlerini değerlendirirken ilgili föydeki koşulları esas alın.

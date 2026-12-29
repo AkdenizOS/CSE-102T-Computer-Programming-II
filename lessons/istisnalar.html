@@ -1,0 +1,36 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> <a href="https://github.com/AkdenizOS/CSE-102T-Computer-Programming-II/blob/main/resources/slides/chapter-12.pdf">Bölüm 12 · PDF</a> · <a href="https://github.com/AkdenizOS/CSE-102T-Computer-Programming-II/blob/main/resources/slides/chapter-42-17.pdf">Bölüm 42-17 · PDF</a>
+  <h1>İstisnalar, dosyalar ve test</h1>
+  <p class="lead">Bir not dosyasında sayı beklerken metin gelirse hangi satır çalışır ve dosyayı kim kapatır?</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="istisnalar-1" data-min="3">
+    <h2>Akışı izle</h2>
+    <pre><code>try { int n = Integer.parseInt("A"); } catch (NumberFormatException e) { System.out.print("?"); } finally { System.out.print("!"); }</code></pre>
+    <div class="box box--intuition">Dönüşüm bir istisna (exception) fırlatır. İlk uyumlu catch bloğuna geçilir. finally bu akışta son sözü alır.</div>
+    <div class="box box--example">İki işaretin sırası ?! olur. Başarılı dönüşümde yalnızca ! basılır.</div>
+    <div class="quiz" id="istisnalar-q1">
+      <p class="quiz__q">Integer.parseInt(&quot;A&quot;) hangi istisnayı fırlatır?</p>
+      <button class="quiz__opt">IOException<span class="why">Hata sayı biçiminden kaynaklanır.</span></button>
+      <button class="quiz__opt" data-correct>NumberFormatException<span class="why">Hata sayı biçiminden kaynaklanır.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="istisnalar-2" data-min="3">
+    <h2>Metin mi bayt mı?</h2>
+    <pre><code>try (Scanner in = new Scanner(file)) { return in.nextInt(); }</code></pre>
+    <div class="box box--rule">Kaynaklı try (try-with-resources), dönüşte de Scanner nesnesini kapatır. Dosya açma hatasını çağırana iletmek için metotta throws FileNotFoundException kullanabilirsin.</div>
+    <div class="box box--example">Metin olarak 42 iki ASCII rakamıdır. DataOutputStream.writeInt(42) ise $4$ bayt yazar. İkili dosyada karşılığı readInt çağrısıdır.</div>
+  </section>
+  <section class="lsec" id="istisnalar-3" data-min="3">
+    <h2>Sınır testi kur</h2>
+    <pre><code>assertEquals(0, Integer.parseInt("0"));</code></pre>
+    <div class="box box--rule">JUnit testinde beklenen ve gerçekleşen değerleri karşılaştır. Sonra ayrı bir testte A girdisinin NumberFormatException ürettiğini doğrula. Ödev 3’teki üniversite sınıflarına aynı ayrımı uygula.</div>
+    <div class="box box--trap">Bir hatayı yakalayıp hiçbir doğrulama yapmadan testi bitirmek, hata hiç oluşmadığında da testin geçmesine yol açabilir.</div>
+    <div class="quiz" id="istisnalar-q2">
+      <p class="quiz__q">DataOutputStream.writeInt(42) çıktısı hangi çağrıyla okunur?</p>
+      <button class="quiz__opt" data-correct>readInt()<span class="why">Okuyucu yazılan ikili biçimle eşleşmelidir.</span></button>
+      <button class="quiz__opt">readUTF()<span class="why">Okuyucu yazılan ikili biçimle eşleşmelidir.</span></button>
+    </div>
+    <div data-exam-ref="2026-vize-12"></div>
+  </section>
+</article>

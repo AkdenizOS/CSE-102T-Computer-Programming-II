@@ -1,0 +1,36 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> <a href="https://github.com/AkdenizOS/CSE-102T-Computer-Programming-II/blob/main/resources/slides/chapter-22.pdf">Bölüm 22 · PDF</a>
+  <h1>Özyineleme ve çağrı yığını</h1>
+  <p class="lead">Vizedeki repeatChar görevinde her çağrının neyi beklediğini ve ne zaman döndüğünü izle.</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="ozyineleme-1" data-min="3">
+    <h2>Durma koşulu</h2>
+    <pre><code>if (n == 0) return "";</code></pre>
+    <div class="box box--intuition">Negatif olmayan n için bir karakteri sıfır kez tekrarlamanın sonucu boş dizgedir. Bu taban durum (base case) yeni çağrı yapmaz.</div>
+    <div class="box box--example">Her adımda $n$ bir azalırsa başlangıçtan tabana $n+1$ çağrıda ulaşılır.</div>
+    <div class="quiz" id="ozyineleme-q1">
+      <p class="quiz__q">Her adımda n bir azalıyor ve n = 0 taban durum. n = 3 ile kaç çağrı yapılır?</p>
+      <button class="quiz__opt">3<span class="why">3, 2, 1 ve 0 değerlerinin her biri bir çağrıdır.</span></button>
+      <button class="quiz__opt" data-correct>4<span class="why">3, 2, 1 ve 0 değerlerinin her biri bir çağrıdır.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="ozyineleme-2" data-min="3">
+    <h2>Dönüşleri birleştir</h2>
+    <pre><code>static String repeatChar(char c, int n) { if (n == 0) return ""; return c + repeatChar(c, n - 1); }</code></pre>
+    <div class="box box--rule">Özyinelemeli çağrı (recursive call) önce küçük problemi çözer. n değeri 2 iken dış çağrı, iç çağrının tek karakterlik sonucunu bekler.</div>
+    <div class="box box--example">repeatChar('x', 2) için dönüşler sırasıyla boş dizge, x ve xx olur.</div>
+  </section>
+  <section class="lsec" id="ozyineleme-3" data-min="3">
+    <h2>Maliyeti say</h2>
+    <pre><code>repeatChar('x', 3)</code></pre>
+    <div class="box box--rule">Yığında aynı anda en fazla dört çağrı vardır. Her dönüşte yeni dizgeye kopyalanan karakter sayıları $1+2+3$ eder. Genel toplam $n(n+1)/2$ olur.</div>
+    <div class="box box--trap">Çağrı sayısı doğrusal olsa da her adımda dizgeyi yeniden kopyalamak karesel maliyet getirir.</div>
+    <div class="quiz" id="ozyineleme-q2">
+      <p class="quiz__q">n sıfırda duruyor ve her adımda azalıyor. Pozitif n için hangi çağrı tabana yaklaşır?</p>
+      <button class="quiz__opt" data-correct>f(n - 1)<span class="why">Azalan parametre sonlu sayıda adımda sıfıra ulaşır.</span></button>
+      <button class="quiz__opt">f(n + 1)<span class="why">Azalan parametre sonlu sayıda adımda sıfıra ulaşır.</span></button>
+    </div>
+    <div data-exam-ref="2018-vize-3a"></div>
+  </section>
+</article>
